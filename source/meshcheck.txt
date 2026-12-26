@@ -1,0 +1,20 @@
+Nozzle hub volume mm3 139588.8237 area mm2 34276.8274 watertight True winding True
+Nozzle hub lip volume mm3 29909.4461 area mm2 24383.9395 watertight True winding True
+Nozzle band volume mm3 90309.9149 area mm2 40822.4538 watertight True winding True
+Nozzle band step volume mm3 8539.7048 area mm2 9972.801 watertight True winding True
+Nozzle band shoulder volume mm3 8539.7048 area mm2 9972.801 watertight True winding True
+Vane 1 volume mm3 2771.1342 area mm2 1944.1445 watertight True winding True
+Disc volume mm3 419172.9012 area mm2 65918.4354 watertight True winding True
+Hub collar volume mm3 2260.0928 area mm2 3763.5412 watertight True winding True
+Hub shoulder volume mm3 3243.5648 area mm2 3289.6541 watertight True winding True
+Hub seat volume mm3 595.9353 area mm2 1571.5201 watertight True winding True
+Blade 1 volume mm3 2129.2884 area mm2 1945.4994 watertight True winding True
+Shroud volume mm3 24796.0602 area mm2 26949.2866 watertight True winding True
+Fin 1 volume mm3 733.1186 area mm2 3126.8081 watertight True winding True
+Fin 2 volume mm3 733.1187 area mm2 3126.808 watertight True winding True
+Fin 3 volume mm3 733.1186 area mm2 3126.8081 watertight True winding True
+Hair volume mm3 0.0433 area mm2 2.1759 watertight True winding True
+Ring volume mm3 103752.7434 area mm2 37315.8373 watertight True winding True
+Liner volume mm3 17125.2199 area mm2 27761.8389 watertight True winding True
+all closed volumes True 90 316508
+cap triangles 7992 inverted or collapsed 0

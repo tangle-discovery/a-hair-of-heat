@@ -1,0 +1,12 @@
+{
+  "origin": "calculated mean-radius example from rainpath.py",
+  "cold_fraction": 0.05,
+  "geometry_sha256": "75fcca448bd53b7c8c94fb6d5a2a628a3319a7e2f4d6eeaedf858883b31fb0c9",
+  "mole_fraction_O2_H2O_CO2": [
+    0.9385732994136173,
+    0.04095113372425206,
+    0.020475566862130645
+  ],
+  "file": "cold.csv",
+  "sha256": "0a537f16077116f36cd79fe4aa27ec895f4eff2c9f6ffbee9f6d0f1361de85b0"
+}

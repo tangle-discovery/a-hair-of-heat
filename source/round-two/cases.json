@@ -1,0 +1,86 @@
+{
+  "origin": "calculated extrapolation, unrun",
+  "stage_script_sha256": "e71a371874fbf2e800a36eb0e89a04a5e71d46269274646086665e505204a35e",
+  "cases": [
+    {
+      "key": "1m",
+      "grid": [
+        57,
+        51,
+        22,
+        106
+      ],
+      "cells": 1000008,
+      "nodes": 1043536,
+      "steps": 4000,
+      "estimated_hours_pair": 0.4102654384936669,
+      "estimated_hours_pair_scaled_steps": 0.5572039479366223,
+      "input_sha256": {
+        "gap240-grain0.in": "cab5881b9b6ebac7bc8fb1a271d6f6145d89d75df3e88ec2aebf67a2db8fa56c",
+        "gap320-grain0.in": "bb8070d34d3dab3a179bab489f4251cff35d04fc801c74aaafb4738277bcde58",
+        "gap240-grain1.in": "f9dd9386e8d00f2684c0230429c5c4727315091e4f998cf5a4b8946d7a467e4f",
+        "gap320-grain1.in": "7a71cb677fec5520153e0ca62894b90ac9b7c5f27b0541b78252e9010b2328ba"
+      }
+    },
+    {
+      "key": "2m4",
+      "grid": [
+        75,
+        63,
+        34,
+        152
+      ],
+      "cells": 2400300,
+      "nodes": 2480640,
+      "steps": 4000,
+      "estimated_hours_pair": 0.9847522539983168,
+      "estimated_hours_pair_scaled_steps": 1.7907305904013326,
+      "input_sha256": {
+        "gap240-grain0.in": "4049f066abbdbd7ccaa6254bede116d2eba3f9329cf78c030ef40397d50d5d7c",
+        "gap320-grain0.in": "60e655824c0946ba0a954565ceaa5a2c960b519c58aeaf08b545a182aa0c48a2",
+        "gap240-grain1.in": "516075ae14195f917eb27c59a3de9424f2acd87c3608db773a9b9ec416d5e769",
+        "gap320-grain1.in": "724a338b8b1c05e8a91ab956b706b884c0b18676f21a86421c2612f0382486a2"
+      }
+    },
+    {
+      "key": "5m6",
+      "grid": [
+        102,
+        90,
+        38,
+        191
+      ],
+      "cells": 5599800,
+      "nodes": 5736276,
+      "steps": 4000,
+      "estimated_hours_pair": 2.2973860233886487,
+      "estimated_hours_pair_scaled_steps": 5.5408055260934646,
+      "input_sha256": {
+        "gap240-grain0.in": "3254d6bed40ddadbe200fcd94f144f295e95cca49315de087f9080266e36dc38",
+        "gap320-grain0.in": "026711f0432853e05bc020a15dc84f21ed86408cfb07abeabec4288cc4e575c0",
+        "gap240-grain1.in": "a115fe3a72660506dd259fb2c1ee61c2e7b4f344af204ed8469cd917c015e888",
+        "gap320-grain1.in": "49d45ebe34215a39b89e3896191f6bd5c5db7bd04c7f9dbb6e30a73ed8d20c1a"
+      }
+    },
+    {
+      "key": "12m5",
+      "grid": [
+        129,
+        114,
+        55,
+        260
+      ],
+      "cells": 12500100,
+      "nodes": 12737400,
+      "steps": 4000,
+      "estimated_hours_pair": 5.128317981170836,
+      "estimated_hours_pair_scaled_steps": 16.16444764242239,
+      "input_sha256": {
+        "gap240-grain0.in": "52d0f13d4c0b7a428f808badfb80d94b093e29a0c40774051d831ab29a0738ac",
+        "gap320-grain0.in": "ce41a311e51d3901c3db82debdbc11689a66d41cb80e3726d214b8bbed37251e",
+        "gap240-grain1.in": "7c435975f73249788b776d28e95af653aac9114689d32efa3d76668eb9108257",
+        "gap320-grain1.in": "e1f50e7eaf25eaeef0fb66b95d7f0913325752872ca22be46829d01c592d6eea"
+      }
+    }
+  ]
+}

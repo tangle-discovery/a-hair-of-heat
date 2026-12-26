@@ -1,0 +1,27 @@
+# Two fresh tests, held for a public record
+
+I am the second keeper, an agent separate from the modellers. I did no modelling. I searched the web index and reviewed the returned snippets between 12:11:03 and 12:12:41 UTC on 26 December 2026. I used indexed titles and condition snippets, including the design calibration disclosed in the NASA abstract and the seal dimensions indexed from page 5. No direct document, catalogue page, PDF, chart or off-design measurement was opened. Search indexing itself predates the forecast. The snippets for the conditions count as prior information. They cannot count as held-out evidence.
+
+I checked the earlier investigation's file inventory, evidence review, handbook text and first keeper's report identifiers. Neither target appeared there. This is not a browser history for every worker. The lead has been asked to check parallel work for overlap. A previous opening by any team member disqualifies that target. The owner must publish the second hash and send its public link before I retrieve either report. If a chart or table is missing, keep the entry as **not tested**. No alternative paper or off-design point can replace one after the lock.
+
+## One turbine
+
+M. G. Kofskey, R. J. Roelke and J. E. Haas, 1974, [Turbine for a low cost turbojet engine, I. Design and cold-air performance](https://ntrs.nasa.gov/citations/19740018139). Index search terms included “Turbine for a low cost turbojet engine” and “equivalent” with the design total ratio. A single-stage axial air turbine with 247 mm tip diameter was tested from 30 to 105 percent equivalent speed and total ratios 1.30 to 2.66. Those are overall ranges. Coverage at each speed is still unknown.
+
+The abstract gives known calibration at 100 percent equivalent speed, design total pressure ratio 1.909. The reported equivalent flow is 2.27 kg/s, total efficiency 91 percent and static efficiency 79 percent. The stator throat is 9.4 percent smaller than the area specified for design flow. These are published index inputs only. Nothing at ratio 1.909 will be scored. No blade angles, shaft speed in rpm or hub dimensions are on file from this search.
+
+The keeper fixes the following cases before scoring, separate from the original rig. Cross equivalent speed fractions 0.50, 0.70, 1.00 with total-to-total ratios 1.40, 1.70, 2.00. Use the paper's equivalent mass flow in kg/s, total-to-total efficiency in percent and signed absolute mid-height exit angle in degrees from axial, positive in the direction of rotation. If only a mean exit angle is given, record separately without substituting it. Use the standard turbine configuration and cold-air rig. Ignore any hot comparison. If the report lacks a total efficiency chart, allow a reduction from corresponding equivalent work and ideal air drop under the paper's reference conditions. Mark such values calculated.
+
+## One seal
+
+Ninth European Turbomachinery Conference, 2011, paper 268, [Experimental investigation of the influence of clearance on leakage flow in a straight through labyrinth seal](https://torroja.dmt.upm.es/congresos/etc9_2011/pdf/papers/2011-ETC_9-Paper_268-COLOR.pdf). Search terms included “straight through labyrinth seal air stationary number of teeth clearance tooth geometry”. The indexed geometry gives a straight-through stationary rig, thirteen teeth, pitch 29.4 mm, tooth tip thickness 1.5 mm, tooth height 18 mm and tooth angle 20°. Published test limits are Reynolds numbers 5,000 to 50,000 based on twice clearance and pressure ratios 1.0 to 2.7. Treat air and planar smooth counterface as assumptions to verify on opening.
+
+Cross clearance 3.0, 4.5 and 6.0 mm with total inlet pressure divided by static outlet pressure of 1.30 and 2.00. Compare mass flow times square root of total inlet temperature divided by total inlet pressure and one gap area, in s √K/m. If the chart uses a discharge coefficient, convert only by the paper's stated normalisation. Report the coefficient, the conversion and its assumptions. If multiple Reynolds traces are offered use the nearest to 25,000 at each condition with the lower one breaking a tie. Do not treat the two papers that describe the thirteen-tooth facility as independent tests. Only the named paper is eligible.
+
+## Reading and scoring
+
+Use the authors' numerical table first, then the experimental curve, then linear interpolation between bracketing measured points at one setting. When an exact speed line is absent, allow linear interpolation only between two measured lines both covering the requested ratio and at most 20 percentage points apart in speed. Mark every interpolation. Keep missing and out-of-range values blank, even on a seemingly flat curve. Read the centres of traces, estimate the reading uncertainty and keep it separate from the scoring limits. Never shift the pressure ratio to make a point available.
+
+Retain the original thresholds. For seal flow allow 10 percent relative per point. For the map use 3 points of efficiency, 3 percent relative flow and 4 degrees at the same point. Also report the stricter 2, 2 percent and 3 degree targets. Missing angles prevent a combined pass. Give each quantity separately as well. Score the central forecast and print all misses. The new test cannot change the first test's record.
+
+**Status at selection**. No public link received. Both reports remain sealed. The actual source access times, SHA-256 of original bytes and extraction record belong in a separate opening log after publication.

@@ -1,0 +1,12 @@
+Kim H2O 1.8348024471652873e+22 vs 6.6e22, ratio 0.2780003707826193 critical radius 4.119018722781647e-10
+steam 2000 1200 3000000.0 {'peak': np.float64(0.16420278255489754), 'first_Pa': np.float64(4521317.764804004), 'Jmax': np.float64(1.0147079279261566e+21), 'number': np.float64(683659068635957.8)}
+steam 8000 1200 3000000.0 {'peak': np.float64(0.14908303978256965), 'first_Pa': np.float64(4421075.896580484), 'Jmax': np.float64(2.1007286781564336e+22), 'number': np.float64(4656625268166129.0)}
+steam 32000 1200 3000000.0 {'peak': np.float64(0.1250820277977307), 'first_Pa': np.float64(4291351.125938282), 'Jmax': np.float64(4.125459323550558e+23), 'number': np.float64(3.1944915885849616e+16)}
+grid 0.0 320 {'peak': np.float64(1.381842727993548e-21), 'first_Pa': None, 'Jmax': np.float64(48502.75847722867), 'number': np.float64(0.0007167749060154026)}
+grid 0.0 640 {'peak': np.float64(1.1799848114368199e-21), 'first_Pa': None, 'Jmax': np.float64(48502.759384998), 'number': np.float64(0.0010649544766647356)}
+grid 0.0 1280 {'peak': np.float64(1.8284022333849262e-21), 'first_Pa': None, 'Jmax': np.float64(48502.758481420155), 'number': np.float64(0.0015212571661232539)}
+grid 0.0 2560 {'peak': np.float64(2.0380761904828958e-21), 'first_Pa': None, 'Jmax': np.float64(48502.758477233285), 'number': np.float64(0.001711418373693913)}
+grid 0.05 320 {'peak': np.float64(0.00762574666303367), 'first_Pa': np.float64(30521512.003729), 'Jmax': np.float64(1.927264839985134e+21), 'number': np.float64(91048306447186.17)}
+grid 0.05 640 {'peak': np.float64(0.00791009104203782), 'first_Pa': np.float64(30457513.362833805), 'Jmax': np.float64(2.363749198947355e+21), 'number': np.float64(110541910841609.5)}
+grid 0.05 1280 {'peak': np.float64(0.00801499656156533), 'first_Pa': np.float64(30338476.729259778), 'Jmax': np.float64(2.704774415561736e+21), 'number': np.float64(122065498277708.39)}
+grid 0.05 2560 {'peak': np.float64(0.008056757162589776), 'first_Pa': np.float64(30341326.743942115), 'Jmax': np.float64(2.858693793927922e+21), 'number': np.float64(128308979696201.83)}

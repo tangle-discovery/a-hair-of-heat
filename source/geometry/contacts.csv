@@ -1,0 +1,173 @@
+a,b,multiplicity,check,overlap_mm3
+Disc,Hub collar,1,boolean,0.0
+Disc,Hub shoulder,1,box,0
+Disc,Hub seat,1,box,0
+Disc,Nozzle hub,1,boolean,0.0
+Disc,Nozzle hub lip,1,boolean,0.0
+Disc,Nozzle band,1,boolean,0.0
+Disc,Nozzle band step,1,box,0
+Disc,Nozzle band shoulder,1,boolean,0.0
+Disc,Blade 1,43,boolean,0.0
+Disc,Vane 1,31,boolean,0.0
+Disc,Shroud,1,boolean,0.0
+Disc,Fin 1,1,boolean,0.0
+Disc,Fin 2,1,boolean,0.0
+Disc,Fin 3,1,boolean,0.0
+Disc,Ring,1,boolean,0.0
+Disc,Liner,1,boolean,0.0
+Hub collar,Hub shoulder,1,boolean,0.0
+Hub collar,Hub seat,1,box,0
+Hub collar,Nozzle hub,1,box,0
+Hub collar,Nozzle hub lip,1,box,0
+Hub collar,Nozzle band,1,box,0
+Hub collar,Nozzle band step,1,box,0
+Hub collar,Nozzle band shoulder,1,box,0
+Hub collar,Blade 1,43,box,0
+Hub collar,Vane 1,31,box,0
+Hub collar,Shroud,1,box,0
+Hub collar,Fin 1,1,box,0
+Hub collar,Fin 2,1,box,0
+Hub collar,Fin 3,1,box,0
+Hub collar,Ring,1,box,0
+Hub collar,Liner,1,box,0
+Hub shoulder,Hub seat,1,boolean,0.0
+Hub shoulder,Nozzle hub,1,box,0
+Hub shoulder,Nozzle hub lip,1,box,0
+Hub shoulder,Nozzle band,1,box,0
+Hub shoulder,Nozzle band step,1,box,0
+Hub shoulder,Nozzle band shoulder,1,box,0
+Hub shoulder,Blade 1,43,box,0
+Hub shoulder,Vane 1,31,box,0
+Hub shoulder,Shroud,1,box,0
+Hub shoulder,Fin 1,1,box,0
+Hub shoulder,Fin 2,1,box,0
+Hub shoulder,Fin 3,1,box,0
+Hub shoulder,Ring,1,box,0
+Hub shoulder,Liner,1,box,0
+Hub seat,Nozzle hub,1,box,0
+Hub seat,Nozzle hub lip,1,box,0
+Hub seat,Nozzle band,1,box,0
+Hub seat,Nozzle band step,1,box,0
+Hub seat,Nozzle band shoulder,1,box,0
+Hub seat,Blade 1,43,box,0
+Hub seat,Vane 1,31,box,0
+Hub seat,Shroud,1,box,0
+Hub seat,Fin 1,1,box,0
+Hub seat,Fin 2,1,box,0
+Hub seat,Fin 3,1,box,0
+Hub seat,Ring,1,box,0
+Hub seat,Liner,1,box,0
+Nozzle hub,Nozzle hub lip,1,boolean,0.0
+Nozzle hub,Nozzle band,1,boolean,0.0
+Nozzle hub,Nozzle band step,1,boolean,0.0
+Nozzle hub,Nozzle band shoulder,1,boolean,0.0
+Nozzle hub,Blade 1,43,box,0
+Nozzle hub,Vane 1,31,boolean,0.0
+Nozzle hub,Shroud,1,box,0
+Nozzle hub,Fin 1,1,box,0
+Nozzle hub,Fin 2,1,box,0
+Nozzle hub,Fin 3,1,box,0
+Nozzle hub,Ring,1,box,0
+Nozzle hub,Liner,1,box,0
+Nozzle hub lip,Nozzle band,1,boolean,0.0
+Nozzle hub lip,Nozzle band step,1,boolean,0.0
+Nozzle hub lip,Nozzle band shoulder,1,boolean,0.0
+Nozzle hub lip,Blade 1,43,box,0
+Nozzle hub lip,Vane 1,31,box,0
+Nozzle hub lip,Shroud,1,box,0
+Nozzle hub lip,Fin 1,1,box,0
+Nozzle hub lip,Fin 2,1,box,0
+Nozzle hub lip,Fin 3,1,box,0
+Nozzle hub lip,Ring,1,box,0
+Nozzle hub lip,Liner,1,box,0
+Nozzle band,Nozzle band step,1,boolean,0.0
+Nozzle band,Nozzle band shoulder,1,boolean,0.0
+Nozzle band,Blade 1,43,box,0
+Nozzle band,Vane 1,31,boolean,0.0
+Nozzle band,Shroud,1,box,0
+Nozzle band,Fin 1,1,box,0
+Nozzle band,Fin 2,1,box,0
+Nozzle band,Fin 3,1,box,0
+Nozzle band,Ring,1,box,0
+Nozzle band,Liner,1,box,0
+Nozzle band step,Nozzle band shoulder,1,box,0
+Nozzle band step,Blade 1,43,box,0
+Nozzle band step,Vane 1,31,boolean,0.0
+Nozzle band step,Shroud,1,box,0
+Nozzle band step,Fin 1,1,box,0
+Nozzle band step,Fin 2,1,box,0
+Nozzle band step,Fin 3,1,box,0
+Nozzle band step,Ring,1,box,0
+Nozzle band step,Liner,1,box,0
+Nozzle band shoulder,Blade 1,43,box,0
+Nozzle band shoulder,Vane 1,31,boolean,0.0
+Nozzle band shoulder,Shroud,1,box,0
+Nozzle band shoulder,Fin 1,1,box,0
+Nozzle band shoulder,Fin 2,1,box,0
+Nozzle band shoulder,Fin 3,1,box,0
+Nozzle band shoulder,Ring,1,box,0
+Nozzle band shoulder,Liner,1,box,0
+Blade 1,Vane 1,1333,box,0
+Blade 1,Shroud,43,boolean,0.0
+Blade 1,Fin 1,43,boolean,0.0
+Blade 1,Fin 2,43,boolean,0.0
+Blade 1,Fin 3,43,boolean,0.0
+Blade 1,Ring,43,boolean,0.0
+Blade 1,Liner,43,boolean,0.0
+Vane 1,Shroud,31,box,0
+Vane 1,Fin 1,31,box,0
+Vane 1,Fin 2,31,box,0
+Vane 1,Fin 3,31,box,0
+Vane 1,Ring,31,box,0
+Vane 1,Liner,31,box,0
+Shroud,Fin 1,1,boolean,0.0
+Shroud,Fin 2,1,boolean,0.0
+Shroud,Fin 3,1,boolean,0.0
+Shroud,Ring,1,boolean,0.0
+Shroud,Liner,1,boolean,0.0
+Fin 1,Fin 2,1,box,0
+Fin 1,Fin 3,1,box,0
+Fin 1,Ring,1,boolean,0.0
+Fin 1,Liner,1,boolean,0.0
+Fin 2,Fin 3,1,box,0
+Fin 2,Ring,1,boolean,0.0
+Fin 2,Liner,1,boolean,0.0
+Fin 3,Ring,1,boolean,0.0
+Fin 3,Liner,1,boolean,0.0
+Ring,Liner,1,boolean,0.0
+Blade 1,Blade 1+1,43,box,0
+Blade 1,Blade 1+2,43,box,0
+Blade 1,Blade 1+3,43,box,0
+Blade 1,Blade 1+4,43,box,0
+Blade 1,Blade 1+5,43,box,0
+Blade 1,Blade 1+6,43,box,0
+Blade 1,Blade 1+7,43,box,0
+Blade 1,Blade 1+8,43,box,0
+Blade 1,Blade 1+9,43,box,0
+Blade 1,Blade 1+10,43,box,0
+Blade 1,Blade 1+11,43,box,0
+Blade 1,Blade 1+12,43,box,0
+Blade 1,Blade 1+13,43,box,0
+Blade 1,Blade 1+14,43,box,0
+Blade 1,Blade 1+15,43,box,0
+Blade 1,Blade 1+16,43,box,0
+Blade 1,Blade 1+17,43,box,0
+Blade 1,Blade 1+18,43,box,0
+Blade 1,Blade 1+19,43,box,0
+Blade 1,Blade 1+20,43,box,0
+Blade 1,Blade 1+21,43,box,0
+Vane 1,Vane 1+1,31,box,0
+Vane 1,Vane 1+2,31,box,0
+Vane 1,Vane 1+3,31,box,0
+Vane 1,Vane 1+4,31,box,0
+Vane 1,Vane 1+5,31,box,0
+Vane 1,Vane 1+6,31,box,0
+Vane 1,Vane 1+7,31,box,0
+Vane 1,Vane 1+8,31,box,0
+Vane 1,Vane 1+9,31,box,0
+Vane 1,Vane 1+10,31,box,0
+Vane 1,Vane 1+11,31,box,0
+Vane 1,Vane 1+12,31,box,0
+Vane 1,Vane 1+13,31,box,0
+Vane 1,Vane 1+14,31,box,0
+Vane 1,Vane 1+15,31,box,0

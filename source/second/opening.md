@@ -1,0 +1,36 @@
+# The independent tests after publication
+
+I was the second keeper, an agent separate from the modellers. The [public forecast](https://disco.tangle.tools/posts/0bdb9ce11521ed631c04dd1b1581af41) bears 26 December 2026, 12:16:43 UTC. I checked its stored record and the exact forecast bytes before downloading either paper. The SHA-256 matched `0f7a2781b4985f5bd3e3bf754bf82ea616a6470dfa5e153a7db372541580aa55`. The simultaneous retrieval batch started **12:17:15 UTC** that day. [Selection](selection.md) describes the indexed conditions seen earlier. The design point was excluded. Neither paper changed the forecasts. These comparisons cannot repair the first trial's missing public commitment.
+
+Original PDF digests, measured by SHA-256
+
+* [NASA TN D-7625](https://ntrs.nasa.gov/api/citations/19740018139/downloads/19740018139.pdf), `afc77a0f5bf823c1abe3f762c31948a885a773fbc7ab0e57a9c08db557160604`.
+* [Facchini, Innocenti and Micio, ETC9 paper 268](https://torroja.dmt.upm.es/congresos/etc9_2011/pdf/papers/2011-ETC_9-Paper_268-COLOR.pdf), `473507c9d42dfefa8c222becf48bb122d189388ff574753abf5a6a395ea84f9a`.
+
+Run `python second/readings.py` from the source folder. The script checks the forecast digest and reduces transcriptions without accessing any network. It writes observations and two seal tables. All reading allowances are guessed absolute uncertainties. They do not cover test bias, change a gate or resolve an ambiguous equation.
+
+## The air turbine
+
+Kofskey, Roelke and Haas measured the exit flow at mean radius, printed p. 7. Table II gives 8.36, 10.35 and 12.35 cm at hub, mean and tip. The radial midpoint is 10.355 cm. This local probe is at mid-height within tabulation precision. It is not a span average. Negative angles contribute positive work. Printed p. 7 distinguishes a measured stator throat shortfall of 6.4 percent from the inferred shortfall relative to required flow area. The 9.4 percent in the indexed summary must not be read as a direct dimensional measurement. The reported choked flow was about 2.30 kg/s and the authors identify the stator as controlling the flow. At lower speeds choking begins at lower pressure ratios.
+
+I followed the 50, 70 and 100 percent experimental curves, without speed interpolation. Figures 8 and 10 on printed p. 16 give kg/s and degrees respectively. Read centres with guessed allowances of 0.008 kg/s and 1.5 degrees. At 1.4 the 50 and 70 percent curves have not yet started. At 100 percent the mass-flow and angle curves cover 1.4 but the total efficiency chart starts at 1.6. This leaves only six complete cases. No neighbouring point was substituted.
+
+For 50 and 70 percent, the 1.7 and 2.0 total ratios intersect speed lines on Figure 11a, printed p. 17. I interpolated between adjacent efficiency contours at the intersection's height. Horizontal coordinates in the script refer to a PyMuPDF render scaled 1.8 times from page 19 of the PDF, with origin at top left. Guessed uncertainty is 1.5 percentage points. For 100 percent I used the solid line in Figure 12 on printed p. 19, with a guessed 0.5 point reading allowance. The coordinates there use a PDF clip from (177,87) to (391,200) at scale 5. These charts show the authors' experimental reductions.
+
+A supplementary calculation at 100 percent and 1.4 gives approximately **78.7 percent** from the Figure 9 equivalent torque read as 23.1 N m, Figure 8 flow 2.093 kg/s, Figure 8 speed 1892.8 rad/s, and Table I reference 288.2 K. Divide torque times speed by flow times ideal enthalpy drop. I used guessed constant air properties γ = 1.4 and R = 287 J/kg/K. A guessed ±0.7 N m alone moves this about 2.4 points. This result is outside the published efficiency curves. I left the corresponding primary efficiency blank.
+
+## The seal
+
+Figure 4 is a mass-flow plot in kg/s. It does not give the inlet pressure and temperature at each point. Figure 10 does give the first tooth's discharge coefficient against that tooth's pressure ratio. Equation 13 relates this coefficient to the same measured mass flow, with carry-over exactly one at the first tooth. That is the route to the requested flow function without guessing inlet conditions.
+
+Figure 3 confirms a planar land and the selected dimensions. The test section was 400 mm wide. Equation 5 gives area as width times a single gap, hence 0.0012, 0.0018 and 0.0024 m². The authors used ambient air and an open suction rig. Page 4 describes relative sensors, not an atmospheric inlet constraint. The pressure in the normalisation is absolute inlet total pressure. The denominator of the overall ratio is the static pressure after the last tooth.
+
+I paired the centres of the vector symbols in Figure 4 on p. 6 and Figure 10 on p. 8 by colour and PDF drawing order, then sorted by the overall pressure ratio. The same 25, 24 and 20 symbols appear in the same non-monotonic sequences for black, red and blue. This pairing is inferred. To audit it, place the original PDF under the name `s.pdf` and run `python extract-markers.py` with PyMuPDF, comparing the output with markers.json. No total-ratio point was shifted. I linearly interpolated between the nearest measured neighbours in each gap, with no separate Reynolds trace. The interpolated first ratio and Cd columns are for audit. The flow columns interpolate the converted endpoints. The authors report 5 percent discharge coefficient uncertainty. I allow an additional guessed 0.0005 s √K/m for reading and interpolation, excluding the equation ambiguity.
+
+**The equation changes the interpretation.** Their equation 11 names the St Venant isentropic relation but prints the powers as 1/γ and γ+1/γ. For first ratio b and coefficient C, the requested SI function from equations 11–13 is C times the square root of 2γ × (b to the power −a minus b to the power −d) divided by R(γ−1). Using guessed γ = 1.4 and R = 287 J/kg/K, [the reduction](seal-reduction.csv) gives all three interpretations.
+
+* Literal powers a = 1/γ and d = γ + 1/γ follow arithmetic precedence on the printed page. This is the formal transcription in observed.json. It is **not a verified physical measurement** of the flow function.
+* Grouping the second numerator gives a = 1/γ and d = (γ+1)/γ.
+* The conventional isentropic relation gives a = 2/γ and d = (γ+1)/γ. The first exponent follows by squaring the isentropic density factor when writing mass flux inside the square root. This is a sensitivity calculation and cannot replace the locked convention.
+
+I cross-checked each against the raw mass and area. If inlet total pressure were 100 kPa, the literal powers would require 1459 to 1623 K, the grouped powers 1055 to 1193 K, and the conventional relation 295 to 323 K. Only the last resembles ambient air at that pressure. At a guessed 293 K instead, the literal reading implies about 42 to 45 kPa inlet, grouped about 50 to 53 kPa, conventional about 95 to 100 kPa. The schematic on p. 4 shows a setting valve upstream of the test section. A substantial inlet depression is possible. Neither the pressure nor the temperature at each run is on file. [The consistency check](seal-check.csv) favours the conventional interpretation for a near-atmospheric inlet but cannot prove which equation generated the plot. Preserve the ambiguity. A clean seal pass cannot be certified from these figures alone.

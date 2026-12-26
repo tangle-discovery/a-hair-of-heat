@@ -1,0 +1,55 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>A hair of heat • Oxygen turbine</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 20% 60%,#1b2d3b,#090d12 62%);color:#edf3f7;font:16px/1.45 system-ui}main{display:grid;align-items:center;grid-template-columns:55% 45%;min-height:100svh;max-width:1420px;margin:auto;padding:4vw;gap:2vw}small{color:#88c9da;letter-spacing:.18em;font-weight:600;font-size:11px}h1{font:normal clamp(36px,4.6vw,72px)/1.05 Georgia,serif;letter-spacing:-.04em;margin:15px 0}p{max-width:38ch;color:#c8d3dc}b{font-variant-numeric:tabular-nums;color:#ffc589}figure{margin:0;text-align:center}svg{width:100%;touch-action:none;cursor:ns-resize;user-select:none}svg:focus-visible{outline:2px solid #ffc589}figcaption{font-size:14px;color:#b9cbd4}section{padding:0 2vw}aside{display:flex;justify-content:space-between;border-bottom:1px solid #344653;padding:10px 0;font-size:15px}footer{font-size:12px;color:#9eafbd;margin-top:18px}a{color:inherit}#hot{font-size:clamp(30px,4.4vw,70px);letter-spacing:-.05em}#head{margin-top:30px}
+@media(max-width:750px){main{display:flex;flex-direction:column;justify-content:center;padding:6vw;gap:22px}figure{max-width:365px}section{padding:0;width:min(100%,410px)}#head{margin-top:12px}p{margin:8px 0}aside{padding:6px 0}}
+main:target{display:block;padding:0}main:target section,main:target figcaption{display:none}main:target svg{width:1100px;margin-top:-210px}main:target figure{height:630px;overflow:hidden}</style>
+<main id="poster"><figure>
+<svg viewBox="0 0 640 500" tabindex="0" role="application" aria-label="Magnified wheel seal. Drag up or down to change the extra gap, or use arrow keys." xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="steel"><stop stop-color="#0a141d"/><stop offset=".12" stop-color="#5d727f"/><stop offset=".32" stop-color="#242d35"/><stop offset=".46" stop-color="#788992"/><stop offset=".57" stop-color="#d0d6d8"/><stop offset=".61" stop-color="#e8edf1"/><stop offset=".68" stop-color="#909da4"/><stop offset=".87" stop-color="#42535e"/><stop offset="1" stop-color="#11171c"/></linearGradient>
+<linearGradient id="shine" x2="0" y2="1"><stop stop-color="#131921"/><stop offset=".12" stop-color="#b3c1cd"/><stop offset=".16" stop-color="#47545e"/><stop offset=".62" stop-color="#101a24"/><stop offset=".98" stop-color="#667684"/><stop offset="1" stop-color="#e0edf0"/></linearGradient>
+<radialGradient id="copper" cx=".35" cy=".2" r=".85"><stop stop-color="#ffe8bc"/><stop offset=".25" stop-color="#dd9256"/><stop offset=".64" stop-color="#a44c22"/><stop offset="1" stop-color="#311507"/></radialGradient>
+<pattern id="lathe" width="3" height="3" patternUnits="userSpaceOnUse"><path stroke="#051320" opacity=".3" d="M0 .4H3"/><path stroke="white" opacity=".15" d="M0 1.4H3"/></pattern>
+<path id="crest" d="M24 387H138Q149 387 151 376L170 301H187L202 376Q204 387 214 387H278Q288 387 291 376L311 301H328L344 376Q346 387 356 387H421Q431 387 433 376L453 301H470L485 376Q487 387 498 387H616V430H24Z"/>
+<g id="blade"><path d="M0 430H72C49 446 50 468 96 493H49Q-15 461 0 430" fill="url(#steel)"/><path d="M0 430C-8 462 28 487 49 493" stroke="#b6c7cf" fill="none"/></g>
+</defs>
+<g id="ring">
+<path d="M24 177L46 144H588L616 177V257H24Z" fill="url(#shine)"/>
+<rect x="24" y="177" width="592" height="68" fill="url(#steel)"/>
+<rect x="24" y="177" width="592" height="68" fill="url(#lathe)"/>
+<path d="M24 177H616M24 245H616" stroke="#e9f6ff" opacity=".6"/>
+<path d="M300 202L320 186L340 202 M300 216L320 232L340 216" stroke="#10181c" stroke-width="4" fill="none"/>
+</g>
+<use href="#crest" fill="url(#steel)" stroke="#aabac7" stroke-width="1.1"/><use href="#crest" fill="url(#lathe)"/>
+<rect x="24" width="592" y="411" height="20" fill="url(#shine)"/>
+<use href="#blade" x="35"/><use href="#blade" x="132"/><use href="#blade" x="229"/><use href="#blade" x="326"/><use href="#blade" x="423"/><use href="#blade" x="520"/>
+<circle cx="320" cy="279" r="21.6" fill="url(#copper)" stroke="#ffa761" stroke-width=".8"/>
+<g fill="#fdd2a6" font-family="system-ui" font-size="19"><text x="353" y="286">hair</text><text id="gap" x="552" y="285" text-anchor="middle"></text></g>
+<path id="rule" stroke="#ffb777" fill="none"/>
+</svg>
+<figcaption>Pull the outer ring up or down • ↑ ↓ keys<br>Magnified section, showing only the extra space</figcaption></figure>
+<section><small>OXYGEN TURBINE &nbsp; / &nbsp; FIRST ESTIMATES</small><h1>A hair of heat</h1>
+<p>Gas that slips over the wheel does less work. To keep the pump turning under the same load, the oxygen fire has to burn hotter.</p>
+<div id="head"><small>EXTRA HEAT &nbsp; · &nbsp; GUESS</small></div>
+<b id="hot" aria-live="polite"></b>
+<aside>Similar shrouded wheel <b id="slope"></b></aside>
+<aside>Leak alone <b id="leak"></b></aside>
+<aside>Leak and mixing <b id="mix"></b></aside>
+<footer>These are competing estimates. Adding the last two counts the leak twice. The spread uses the supplied calculations for an 80 µm hair, scaled linearly as a guess. Unverified.<br><br>Based on <a href="https://disco.tangle.tools/posts/0616395cf8b34e8f35e0bac9c4dbc22c">Engine Teams’ two-fire engine</a>. Calculated, never built.</footer></section></main>
+<script>
+const el=id=>document.getElementById(id),svg=document.querySelector('svg');
+let g=80,start;
+function paint(v){
+ g=Math.max(80,Math.min(400,Math.round(v/5)*5)); const n=g/80,d=44*(n-1),f=x=>(x*n).toFixed(1);
+ el('ring').setAttribute('transform','translate(0 '+(-d)+')');
+ el('gap').textContent='+'+g+' µm';el('gap').setAttribute('y',285-d/2);
+ el('rule').setAttribute('d','M613 '+(257-d)+'h12m-6 0v'+(44+d)+'m-6 0h12');
+ el('hot').textContent='+'+f(.8)+' to +'+f(3)+' K';
+ ['slope','leak','mix'].forEach((k,i)=>el(k).textContent='+'+f([.8,2.2,3][i])+' K');
+}
+svg.onpointerdown=e=>{svg.setPointerCapture(e.pointerId);start=[e.clientY,g]};
+svg.onpointermove=e=>{if(start)paint(start[1]+(start[0]-e.clientY)*500/svg.getBoundingClientRect().height*80/44)};
+svg.onlostpointercapture=()=>start=null;
+svg.onkeydown=e=>{if(e.key.startsWith('Arrow')){e.preventDefault();paint(g+(['ArrowUp','ArrowRight'].includes(e.key)?20:-20))}else if(e.key==='Home')paint(80)};
+paint(g)
+</script></html>

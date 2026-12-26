@@ -1,0 +1,365 @@
+[
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      0.5,
+      1.4
+    ],
+    "name": "flow",
+    "observed": null,
+    "uncertainty": null,
+    "source": "TN D-7625 Figs 8 to 11. Ratio below measured speed line"
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      0.5,
+      1.4
+    ],
+    "name": "angle",
+    "observed": null,
+    "uncertainty": null,
+    "source": "TN D-7625 Figs 8 to 11. Ratio below measured speed line"
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      0.5,
+      1.4
+    ],
+    "name": "efficiency",
+    "observed": null,
+    "uncertainty": null,
+    "source": "TN D-7625 Figs 8 to 11. Ratio below measured speed line"
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      0.5,
+      1.7
+    ],
+    "name": "flow",
+    "observed": 2.262,
+    "uncertainty": 0.008,
+    "source": "TN D-7625 p.16 Fig.8 curve"
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      0.5,
+      1.7
+    ],
+    "name": "angle",
+    "observed": -33.5,
+    "uncertainty": 1.5,
+    "source": "TN D-7625 p.16 Fig.10 mid-height curve"
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      0.5,
+      1.7
+    ],
+    "name": "efficiency",
+    "observed": 79.4,
+    "uncertainty": 1.5,
+    "source": "TN D-7625 p.17 Fig.11a contour interpolation"
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      0.5,
+      2.0
+    ],
+    "name": "flow",
+    "observed": 2.3,
+    "uncertainty": 0.008,
+    "source": "TN D-7625 p.16 Fig.8 curve"
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      0.5,
+      2.0
+    ],
+    "name": "angle",
+    "observed": -41.0,
+    "uncertainty": 1.5,
+    "source": "TN D-7625 p.16 Fig.10 mid-height curve"
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      0.5,
+      2.0
+    ],
+    "name": "efficiency",
+    "observed": 77.3,
+    "uncertainty": 1.5,
+    "source": "TN D-7625 p.17 Fig.11a contour interpolation"
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      0.7,
+      1.4
+    ],
+    "name": "flow",
+    "observed": null,
+    "uncertainty": null,
+    "source": "TN D-7625 Figs 8 to 11. Ratio below measured speed line"
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      0.7,
+      1.4
+    ],
+    "name": "angle",
+    "observed": null,
+    "uncertainty": null,
+    "source": "TN D-7625 Figs 8 to 11. Ratio below measured speed line"
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      0.7,
+      1.4
+    ],
+    "name": "efficiency",
+    "observed": null,
+    "uncertainty": null,
+    "source": "TN D-7625 Figs 8 to 11. Ratio below measured speed line"
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      0.7,
+      1.7
+    ],
+    "name": "flow",
+    "observed": 2.247,
+    "uncertainty": 0.008,
+    "source": "TN D-7625 p.16 Fig.8 curve"
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      0.7,
+      1.7
+    ],
+    "name": "angle",
+    "observed": -6.0,
+    "uncertainty": 1.5,
+    "source": "TN D-7625 p.16 Fig.10 mid-height curve"
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      0.7,
+      1.7
+    ],
+    "name": "efficiency",
+    "observed": 85.9,
+    "uncertainty": 1.5,
+    "source": "TN D-7625 p.17 Fig.11a contour interpolation"
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      0.7,
+      2.0
+    ],
+    "name": "flow",
+    "observed": 2.293,
+    "uncertainty": 0.008,
+    "source": "TN D-7625 p.16 Fig.8 curve"
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      0.7,
+      2.0
+    ],
+    "name": "angle",
+    "observed": -23.0,
+    "uncertainty": 1.5,
+    "source": "TN D-7625 p.16 Fig.10 mid-height curve"
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      0.7,
+      2.0
+    ],
+    "name": "efficiency",
+    "observed": 85.9,
+    "uncertainty": 1.5,
+    "source": "TN D-7625 p.17 Fig.11a contour interpolation"
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      1.0,
+      1.4
+    ],
+    "name": "flow",
+    "observed": 2.093,
+    "uncertainty": 0.008,
+    "source": "TN D-7625 p.16 Fig.8 curve"
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      1.0,
+      1.4
+    ],
+    "name": "angle",
+    "observed": 42.0,
+    "uncertainty": 1.5,
+    "source": "TN D-7625 p.16 Fig.10 mid-height curve"
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      1.0,
+      1.4
+    ],
+    "name": "efficiency",
+    "observed": null,
+    "uncertainty": null,
+    "source": "TN D-7625 pp.17,19 Figs 11a,12. Ratio below efficiency chart. Torque reduction separately in opening.md"
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      1.0,
+      1.7
+    ],
+    "name": "flow",
+    "observed": 2.233,
+    "uncertainty": 0.008,
+    "source": "TN D-7625 p.16 Fig.8 curve"
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      1.0,
+      1.7
+    ],
+    "name": "angle",
+    "observed": 25.5,
+    "uncertainty": 1.5,
+    "source": "TN D-7625 p.16 Fig.10 mid-height curve"
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      1.0,
+      1.7
+    ],
+    "name": "efficiency",
+    "observed": 89.5,
+    "uncertainty": 0.5,
+    "source": "TN D-7625 p.19 Fig.12 solid curve"
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      1.0,
+      2.0
+    ],
+    "name": "flow",
+    "observed": 2.275,
+    "uncertainty": 0.008,
+    "source": "TN D-7625 p.16 Fig.8 curve"
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      1.0,
+      2.0
+    ],
+    "name": "angle",
+    "observed": 9.0,
+    "uncertainty": 1.5,
+    "source": "TN D-7625 p.16 Fig.10 mid-height curve"
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      1.0,
+      2.0
+    ],
+    "name": "efficiency",
+    "observed": 91.1,
+    "uncertainty": 0.5,
+    "source": "TN D-7625 p.19 Fig.12 solid curve"
+  },
+  {
+    "group": "ETC9-268",
+    "case": [
+      3.0,
+      1.3
+    ],
+    "name": "flow",
+    "observed": 0.015945,
+    "uncertainty": 0.0005,
+    "source": "ETC9 paper 268 Figs 4,10 paired and interpolated. Eq.11 literal. Ambiguous exponents. See seal-reduction.csv"
+  },
+  {
+    "group": "ETC9-268",
+    "case": [
+      3.0,
+      2.0
+    ],
+    "name": "flow",
+    "observed": 0.019809,
+    "uncertainty": 0.0005,
+    "source": "ETC9 paper 268 Figs 4,10 paired and interpolated. Eq.11 literal. Ambiguous exponents. See seal-reduction.csv"
+  },
+  {
+    "group": "ETC9-268",
+    "case": [
+      4.5,
+      1.3
+    ],
+    "name": "flow",
+    "observed": 0.019381,
+    "uncertainty": 0.0005,
+    "source": "ETC9 paper 268 Figs 4,10 paired and interpolated. Eq.11 literal. Ambiguous exponents. See seal-reduction.csv"
+  },
+  {
+    "group": "ETC9-268",
+    "case": [
+      4.5,
+      2.0
+    ],
+    "name": "flow",
+    "observed": 0.024665,
+    "uncertainty": 0.0005,
+    "source": "ETC9 paper 268 Figs 4,10 paired and interpolated. Eq.11 literal. Ambiguous exponents. See seal-reduction.csv"
+  },
+  {
+    "group": "ETC9-268",
+    "case": [
+      6.0,
+      1.3
+    ],
+    "name": "flow",
+    "observed": 0.024332,
+    "uncertainty": 0.0005,
+    "source": "ETC9 paper 268 Figs 4,10 paired and interpolated. Eq.11 literal. Ambiguous exponents. See seal-reduction.csv"
+  },
+  {
+    "group": "ETC9-268",
+    "case": [
+      6.0,
+      2.0
+    ],
+    "name": "flow",
+    "observed": 0.032095,
+    "uncertainty": 0.0005,
+    "source": "ETC9 paper 268 Figs 4,10 paired and interpolated. Eq.11 literal. Ambiguous exponents. See seal-reduction.csv"
+  }
+]

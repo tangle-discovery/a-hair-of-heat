@@ -1,0 +1,236 @@
+[
+  {
+    "gate": 1,
+    "status": "fail",
+    "value": "Reference at ratio 1.75 closed. Stage field and unmodified parent did not close. All nozzle checks passed.",
+    "numerical_error": "Shaft 9.35e-14 relative, mass 2.84e-14 kg/s, energy 2.72e-14 relative. Price check 7.65e-6 relative. Stage mass up to 0.626%, energy 0.544%.",
+    "command": "python reference.py, python stage/stage.py --check and python seal/run.py --checks in separate work directories",
+    "hashes": {
+      "balance.md": "dde91ef50452fe34d3d0eb4ded3ed68bafb74f33a45c91d72bc2d09ad587baa9",
+      "reference.log": "613881c8420f12335fb4bf9e5a839b579324b65e669d3b69df170d1b69bd8fe3",
+      "stage/progress.md": "b8c8df43d4d2373d036f00804fcae3cb0db674ef16fd196604ec9d86e6c3601e",
+      "seal/progress.md": "eb0abb3c19dee86f6b9cdc44043ccc983e925487d22efec1f9ebc20566e9f077"
+    },
+    "geometry_sha256": "75fcca448bd53b7c8c94fb6d5a2a628a3319a7e2f4d6eeaedf858883b31fb0c9",
+    "commit": "c1e923ab5aba3cd9d0b75a47f745194f3e09b02f",
+    "maker": "Cycle, stage and seal agents",
+    "checker": "Lead replayed cycle and stage nozzle, seal agent repeated verification"
+  },
+  {
+    "gate": 2,
+    "status": "pass",
+    "value": "Pure oxygen 180.599 MW against 189.3 MW. Booster charged on oxygen shaft.",
+    "numerical_error": "4.60% low versus reference, gas composition uncertain",
+    "command": "python benchmark.py",
+    "hashes": {
+      "benchmark.txt": "d80f6c17a248155d56c86d97b4f6354d4bdf465c1f191bd9286743ede0526c0f",
+      "reference.log": "613881c8420f12335fb4bf9e5a839b579324b65e669d3b69df170d1b69bd8fe3",
+      "extras.md": "9413cad850064a63522ce1847885816541ac0345a5eb2d2fddffb76810e6d057"
+    },
+    "geometry_sha256": "75fcca448bd53b7c8c94fb6d5a2a628a3319a7e2f4d6eeaedf858883b31fb0c9",
+    "commit": "c1e923ab5aba3cd9d0b75a47f745194f3e09b02f",
+    "maker": "Cycle agent",
+    "checker": "Lead benchmark"
+  },
+  {
+    "gate": 3,
+    "status": "fail",
+    "value": "First public commitment gate fails. Seal 3/6, water 2/2, full turbine cases 0/9. Second publicly registered turbine 0/9 overall despite 7/7 covered flows. Second seal unresolved.",
+    "numerical_error": "First largest miss 6.29 allowances. Both tables include missing measurements.",
+    "command": "python score.py && python second_score.py",
+    "hashes": {
+      "blind/misses.csv": "6435626cc92a650e9a5ad941e11b16cbc68d65c7d1e7ad1d2980472ae5d715aa",
+      "second/misses.csv": "3c4a89b3534effc405583a129345967931567b2483a2a15ca5379506e69bfa30",
+      "blind/opening.md": "984ca8ebbf256edff2bfff7f203fb1aa36e421af156752259ecd9b44e5c8e71d",
+      "second/opening.md": "70ee1b3008fb141a25ad6ac78136485ab660382bac1d8544c11be9b9570872f7",
+      "prediction-hash.md": "e2c74a5f2776b99e7d5e9d5c664f70166cb5845ddfeb32c1e0c66cfc62b632eb",
+      "prediction-hash-2.md": "a386ff63316d9403393fee7bf0fd091afaeb62ac0530a4558c70846382870c27"
+    },
+    "geometry_sha256": "75fcca448bd53b7c8c94fb6d5a2a628a3319a7e2f4d6eeaedf858883b31fb0c9",
+    "commit": "c1e923ab5aba3cd9d0b75a47f745194f3e09b02f",
+    "maker": "Lead",
+    "checker": "Keeper agents and public second timestamp"
+  },
+  {
+    "gate": 4,
+    "status": "fail",
+    "value": "Three paired grids each. The stage has no defensible grid bound.",
+    "numerical_error": "Stage last shift 195%, cavity 1.61%, both nonmonotone.",
+    "command": "node transfer.js",
+    "hashes": {
+      "transfer.csv": "d7b9c27eb1e93d03e021a29db77acb5f7f97f8b1f627acee739d6481360e90bc",
+      "seal/rematch.csv": "1f430604e6cc6a577f268b02fc7552b95dcb286f319fdb5ace477635f5dbf48b",
+      "stage/extended/c_pair.csv": "f8d18a6f078e3d40a3d2ffa1d4389436792f85b88972e8b97d36a21694bb9f09",
+      "round-two/audit.csv": "77f6b1b676ba93125248e94ee904796fa42821b5f4991493f15b93a53b793ed4"
+    },
+    "geometry_sha256": "75fcca448bd53b7c8c94fb6d5a2a628a3319a7e2f4d6eeaedf858883b31fb0c9",
+    "commit": "c1e923ab5aba3cd9d0b75a47f745194f3e09b02f",
+    "maker": "Stage and seal agents",
+    "checker": "Lead paired transfer"
+  },
+  {
+    "gate": 5,
+    "status": "partial",
+    "value": "Three comparisons at the inferred throat give 0.37, 0.79 and 2.13 K. Full screening range 0.18 to 3.46 K. Static slope lacks measured leaked-share scaling.",
+    "numerical_error": "Physical error unknown. Loss coefficients separate, reference gas and shaft response shared.",
+    "command": "node sample.js && node transfer.js",
+    "hashes": {
+      "hair.csv": "1a37c1cba2775e9ad80820e919c9c8cd3fd62522f7fff1b09a1dbe76acdcbc7d",
+      "price.md": "4f2cffebd36db34900dff504f15cb811175e69499e2be7e2c7ef1a7c3c742ea4",
+      "transfer.csv": "d7b9c27eb1e93d03e021a29db77acb5f7f97f8b1f627acee739d6481360e90bc"
+    },
+    "geometry_sha256": "75fcca448bd53b7c8c94fb6d5a2a628a3319a7e2f4d6eeaedf858883b31fb0c9",
+    "commit": "c1e923ab5aba3cd9d0b75a47f745194f3e09b02f",
+    "maker": "Lead and flow agents",
+    "checker": "Lead repeat only"
+  },
+  {
+    "gate": 6,
+    "status": "pass",
+    "value": "Isolated crossing 524.74 K. A point saves 1.08 K there. Separate two-shaft check retains 13 to 21% across three cold-patch thresholds.",
+    "numerical_error": "Below 0.00001 K difference. Shared property engine.",
+    "command": "python benchmark.py && python independent.py",
+    "hashes": {
+      "independent.txt": "1af94aff7c887b86454992c58f73cf6483344aac5053f1903437173acbaeb6f3",
+      "benchmark.txt": "d80f6c17a248155d56c86d97b4f6354d4bdf465c1f191bd9286743ede0526c0f",
+      "crosscheck.md": "4b240a476d253814635ae103f09e5c646e7360424b02df1c7a40092bd7c76b26",
+      "paired.md": "5eaa8b5a9c8ce4df46e4d429684e2d0413eb07a27c1cb3b537d1c2348a781d76",
+      "rain/paired.csv": "f8535bee245412206bd5d037a4b10bf02573834001fd52d88e381d51068fc39d",
+      "rain/pair_check.log": "c3e54d5f0ba7d629f9aa0f295b462707b69bac25cc12d9919112e7c925e9688a"
+    },
+    "geometry_sha256": "75fcca448bd53b7c8c94fb6d5a2a628a3319a7e2f4d6eeaedf858883b31fb0c9",
+    "commit": "c1e923ab5aba3cd9d0b75a47f745194f3e09b02f",
+    "maker": "Lead",
+    "checker": "Independent corner agent"
+  },
+  {
+    "gate": 7,
+    "status": "partial",
+    "value": "Cold patch. Dry 517 to 547 K. Wet 502 to 508 K conditional. Dry metal at 0.25 conductance 535 to 576 K before wet penalty. Surface can be dry, wet or icy.",
+    "numerical_error": "Cold nozzle rate low by factor 3.60. Steam pressure rise and model onset differ in definition. Wall coupling unknown.",
+    "command": "python repeat.py",
+    "hashes": {
+      "rain.md": "a75e7dcfaac40a9ce4f2e4b3823bfeae52edc92a966123d92dc89994f923ca00",
+      "rain/minimum.csv": "896c8b55254919a36e7d942374dfc2046c12aa25a892a8df1a4351407c241aae",
+      "rain/wet.csv": "bb5cc3e050ffb96b760d734e8ad98efe3b0af279f638a5354b3cbe130733acf3",
+      "rain/surface.csv": "f36e1bb408f5e3526256e5b9445a6b2940d89d8ad0a213d1518c9fed6cfe3135",
+      "rain/drywall.csv": "d59934d6df2b8fe19cb982fe41ebbfb0b6760f02166b7a8ea36ab233bd50ab04",
+      "rain/kinetic_grid.csv": "b44e92dea903e4b54c4d0b0018c67bea590e21dd00c2014af902eaf98896b9ba"
+    },
+    "geometry_sha256": "75fcca448bd53b7c8c94fb6d5a2a628a3319a7e2f4d6eeaedf858883b31fb0c9",
+    "commit": "c1e923ab5aba3cd9d0b75a47f745194f3e09b02f",
+    "maker": "Lead",
+    "checker": "Fresh numerical replay only"
+  },
+  {
+    "gate": 8,
+    "status": "pass",
+    "value": "Engine Reynolds number unvalidated. Extra micron 0 to 16.38 K at inferred throat.",
+    "numerical_error": "Assumed 0 to 3 points. Physical law not tested.",
+    "command": "python extras.py",
+    "hashes": {
+      "penalties.csv": "84f8a99aaae6153eb75e450655502e7520264723023eb9c27183354c134d3a66",
+      "extras.md": "9413cad850064a63522ce1847885816541ac0345a5eb2d2fddffb76810e6d057"
+    },
+    "geometry_sha256": "75fcca448bd53b7c8c94fb6d5a2a628a3319a7e2f4d6eeaedf858883b31fb0c9",
+    "commit": "c1e923ab5aba3cd9d0b75a47f745194f3e09b02f",
+    "maker": "Lead",
+    "checker": "Fresh replay"
+  },
+  {
+    "gate": 9,
+    "status": "fail",
+    "value": "Exhibit at 115%, rated 21 MW. Disc yield margin −0.066, blade bending ultimate −0.302. 494 and 17 local closures in paired draws.",
+    "numerical_error": "Nearest frequency 5.67% from vane passing. Actual burst not tested.",
+    "command": "python metal/check.py",
+    "hashes": {
+      "metal/check.txt": "72654d2391da3005b0b1e3d85f8aea9a07c05c7a8290d12848a8438d1252f54a",
+      "metal/data/show-strength4.csv": "843d91ca152341a0f1a4548ecfd892e42a754978f2324abebd8da89e913b8fed",
+      "metal/data/show-modes4.csv": "87b7c231f94c8c7a280862960337db50aa6a515b3065e55faf469070d64a2ec9",
+      "metal/data/show-draws.csv": "5d2c0808ef250157199b76547b39f3b88591a01043db02f11afbb2c62ad71a6b"
+    },
+    "geometry_sha256": "75fcca448bd53b7c8c94fb6d5a2a628a3319a7e2f4d6eeaedf858883b31fb0c9",
+    "commit": "c1e923ab5aba3cd9d0b75a47f745194f3e09b02f",
+    "maker": "Structural agent",
+    "checker": "Lead recomputed margins and counts"
+  },
+  {
+    "gate": 10,
+    "status": "partial",
+    "value": "All 89 stage solids valid, 3916 pairs checked. Register includes missing data. Parent bodies outside this stage lack individual checks.",
+    "numerical_error": "No detected overlap. Numerical seam 0.003 mm.",
+    "command": "python solids.py && python alloys.py",
+    "hashes": {
+      "geometry/solids.json": "74b29a26de30d2f18e39a0252d0a1d93be1ff80695ae8e21b1346687308e8c35",
+      "geometry/contacts.csv": "f21bf4a3225e3661fa56f2779dacd4038f000da7cfad0ebb2e818c2cba8837fa",
+      "alloys.csv": "e0e818bb4f62c31d7700e5e2e4b311161a8a234bbaec864cff16501ebc03e254"
+    },
+    "geometry_sha256": "75fcca448bd53b7c8c94fb6d5a2a628a3319a7e2f4d6eeaedf858883b31fb0c9",
+    "commit": "c1e923ab5aba3cd9d0b75a47f745194f3e09b02f",
+    "maker": "Lead",
+    "checker": "OCCT import and intersections"
+  },
+  {
+    "gate": 11,
+    "status": "not tested",
+    "value": "Offline software graphics only. Laptop and phone targets not tested.",
+    "numerical_error": "Ten-step mouse dispatch 0.653 s, no photon timing.",
+    "command": "Manual timed drag on target devices required",
+    "hashes": {
+      "visual.md": "c0d7af7e56e50229117e5e341c0e8978abd1bd9be9469f7fbe1b45270acb9838"
+    },
+    "geometry_sha256": "75fcca448bd53b7c8c94fb6d5a2a628a3319a7e2f4d6eeaedf858883b31fb0c9",
+    "commit": "c1e923ab5aba3cd9d0b75a47f745194f3e09b02f",
+    "maker": "Exhibit team",
+    "checker": "Agent testers using software rendering"
+  },
+  {
+    "gate": 12,
+    "status": "partial",
+    "value": "7/10 counting one upper-edge reading. Six reported both endpoints. Iterative versions.",
+    "numerical_error": "Screenshot timing includes tool delays. No human cohort.",
+    "command": "One-minute unaided visits",
+    "hashes": {
+      "visits.md": "ddc4ffc6b9795a63cf567abe552bd27f2c5922c39f3dc0835860d59d5f18d392",
+      "visitor.md": "a5be0ab707168da3ce30197b3c49cc30b2b98671864ff472b4a37810168bf3db"
+    },
+    "geometry_sha256": "75fcca448bd53b7c8c94fb6d5a2a628a3319a7e2f4d6eeaedf858883b31fb0c9",
+    "commit": "c1e923ab5aba3cd9d0b75a47f745194f3e09b02f",
+    "maker": "Exhibit team",
+    "checker": "Ten agent visitors"
+  },
+  {
+    "gate": 13,
+    "status": "partial",
+    "value": "Both final judges saw no obvious defects at 760 px. Earlier judges found speckle. Full-size grain remains.",
+    "numerical_error": "Subjective, no instrumental error estimate",
+    "command": "Inspect the stills beside the cited photograph",
+    "hashes": {
+      "plates.md": "644fa15f1c991bb1ac2bf02f1ff54d990b40e96188f21d5c5da0d450a8364a04",
+      "still.py": "89d101bca2b6c8883331948ecb740590afb715bd6edf265ed3c9cb8b292e21fb",
+      "meshcheck.txt": "7c5e662b09080e676486fbbf8d651d372261749112ac0f3bebbe38f0d8b9c62e"
+    },
+    "geometry_sha256": "75fcca448bd53b7c8c94fb6d5a2a628a3319a7e2f4d6eeaedf858883b31fb0c9",
+    "commit": "c1e923ab5aba3cd9d0b75a47f745194f3e09b02f",
+    "maker": "Visual agent and lead",
+    "checker": "Visual agent reviewers"
+  },
+  {
+    "gate": 14,
+    "status": "partial",
+    "value": "All headline numbers and 10000 draw rows reproduced. Four fins changed the page, price and 90 valid solids.",
+    "numerical_error": "Bitwise identical engines.csv on this computer. Clean dependency installation elsewhere not tested.",
+    "command": "python repeat.py and python remix.py 4 ../four",
+    "hashes": {
+      "REPEAT.md": "a7e18f3477eb5577cf084778b0dcb94dc500fa5ebd58239bc3c7939edd1670e8",
+      "repeat.py": "4caab1d26fd254378daf7845843ada4984de0d68777a3bf847c98dcb37830229",
+      "geometry/four.json": "db00715d59de09a485a75371ef7bf8834353f852c889828695e68a516946cc79",
+      "solids.md": "64844be142033a9fcada1bd0c1f28d80ecc8f60db9d0a8b01219edd4cd582256",
+      "headlines.json": "efff1f9f34d25387da19f96f959d51304f466d51c3038ec9ba0da00483abeb2e"
+    },
+    "geometry_sha256": "75fcca448bd53b7c8c94fb6d5a2a628a3319a7e2f4d6eeaedf858883b31fb0c9",
+    "commit": "c1e923ab5aba3cd9d0b75a47f745194f3e09b02f",
+    "maker": "Lead",
+    "checker": "Independent working copy, same host"
+  }
+]

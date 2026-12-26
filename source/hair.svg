@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img"><title>Calculated change in oxygen turbine inlet temperature</title><rect width="100%" height="100%" fill="#091520"/>
+<text x="62" y="64" font-size="38" font-family="sans-serif" fill="#dce6eb" text-anchor="start">A hair of clearance, paid for in kelvins</text>
+<text x="62" y="104" font-size="19" font-family="sans-serif" fill="#dce6eb" text-anchor="start">Calculated change from 0.24 mm. Thin outlines span all three estimates across 10,000 paired scenarios.</text>
+<polyline points="110,599 1010,599" stroke="#819aab" fill="none" stroke-width="1" stroke-dasharray="none" opacity="0.22"/>
+<text x="89" y="605" font-size="17" font-family="sans-serif" fill="#9db4c6" text-anchor="end">-12</text>
+<polyline points="110,563 1010,563" stroke="#819aab" fill="none" stroke-width="1" stroke-dasharray="none" opacity="0.22"/>
+<text x="89" y="569" font-size="17" font-family="sans-serif" fill="#9db4c6" text-anchor="end">-10</text>
+<polyline points="110,527 1010,527" stroke="#819aab" fill="none" stroke-width="1" stroke-dasharray="none" opacity="0.22"/>
+<text x="89" y="533" font-size="17" font-family="sans-serif" fill="#9db4c6" text-anchor="end">-8</text>
+<polyline points="110,491 1010,491" stroke="#819aab" fill="none" stroke-width="1" stroke-dasharray="none" opacity="0.22"/>
+<text x="89" y="497" font-size="17" font-family="sans-serif" fill="#9db4c6" text-anchor="end">-6</text>
+<polyline points="110,455 1010,455" stroke="#819aab" fill="none" stroke-width="1" stroke-dasharray="none" opacity="0.22"/>
+<text x="89" y="461" font-size="17" font-family="sans-serif" fill="#9db4c6" text-anchor="end">-4</text>
+<polyline points="110,419 1010,419" stroke="#819aab" fill="none" stroke-width="1" stroke-dasharray="none" opacity="0.22"/>
+<text x="89" y="425" font-size="17" font-family="sans-serif" fill="#9db4c6" text-anchor="end">-2</text>
+<polyline points="110,383 1010,383" stroke="#819aab" fill="none" stroke-width="1" stroke-dasharray="none" opacity="0.7"/>
+<text x="89" y="389" font-size="17" font-family="sans-serif" fill="#9db4c6" text-anchor="end">0</text>
+<polyline points="110,347 1010,347" stroke="#819aab" fill="none" stroke-width="1" stroke-dasharray="none" opacity="0.22"/>
+<text x="89" y="353" font-size="17" font-family="sans-serif" fill="#9db4c6" text-anchor="end">2</text>
+<polyline points="110,311 1010,311" stroke="#819aab" fill="none" stroke-width="1" stroke-dasharray="none" opacity="0.22"/>
+<text x="89" y="317" font-size="17" font-family="sans-serif" fill="#9db4c6" text-anchor="end">4</text>
+<polyline points="110,275 1010,275" stroke="#819aab" fill="none" stroke-width="1" stroke-dasharray="none" opacity="0.22"/>
+<text x="89" y="281" font-size="17" font-family="sans-serif" fill="#9db4c6" text-anchor="end">6</text>
+<polyline points="110,239 1010,239" stroke="#819aab" fill="none" stroke-width="1" stroke-dasharray="none" opacity="0.22"/>
+<text x="89" y="245" font-size="17" font-family="sans-serif" fill="#9db4c6" text-anchor="end">8</text>
+<polyline points="110,203 1010,203" stroke="#819aab" fill="none" stroke-width="1" stroke-dasharray="none" opacity="0.22"/>
+<text x="89" y="209" font-size="17" font-family="sans-serif" fill="#9db4c6" text-anchor="end">10</text>
+<polyline points="110,167 1010,167" stroke="#819aab" fill="none" stroke-width="1" stroke-dasharray="none" opacity="0.22"/>
+<text x="89" y="173" font-size="17" font-family="sans-serif" fill="#9db4c6" text-anchor="end">12</text>
+<text x="74" y="146" font-size="17" font-family="sans-serif" fill="#dce6eb" text-anchor="start">K</text>
+<polyline points="110.0,154 110.0,615" stroke="#b2c7d5" fill="none" stroke-width="1" stroke-dasharray="4,6" opacity="0.55"/>
+<text x="110.0" y="642" font-size="18" font-family="sans-serif" fill="#b2c7d5" text-anchor="middle">0.08</text>
+<polyline points="335.0,154 335.0,615" stroke="#b2c7d5" fill="none" stroke-width="1" stroke-dasharray="4,6" opacity="0.55"/>
+<text x="335.0" y="642" font-size="18" font-family="sans-serif" fill="#b2c7d5" text-anchor="middle">0.16</text>
+<polyline points="559.9999999999999,154 559.9999999999999,615" stroke="#b2c7d5" fill="none" stroke-width="1" stroke-dasharray="4,6" opacity="0.55"/>
+<text x="559.9999999999999" y="642" font-size="18" font-family="sans-serif" fill="#b2c7d5" text-anchor="middle">0.24</text>
+<polyline points="785.0,154 785.0,615" stroke="#b2c7d5" fill="none" stroke-width="1" stroke-dasharray="4,6" opacity="0.55"/>
+<text x="785.0" y="642" font-size="18" font-family="sans-serif" fill="#b2c7d5" text-anchor="middle">0.32</text>
+<polyline points="1010.0,154 1010.0,615" stroke="#b2c7d5" fill="none" stroke-width="1" stroke-dasharray="4,6" opacity="0.55"/>
+<text x="1010.0" y="642" font-size="18" font-family="sans-serif" fill="#b2c7d5" text-anchor="middle">0.40</text>
+<text x="1050" y="642" font-size="18" font-family="sans-serif" fill="#dce6eb" text-anchor="start">gap, mm</text>
+<polyline points="110.0,585.1791237733685 335.0,485.2897814146197 559.9999999999999,383 785.0,378.89711408752646 1010.0,374.7901555678957" stroke="#aac5da" fill="none" stroke-width="1.6" stroke-dasharray="none" opacity="0.8"/>
+<polyline points="110.0,391.19357686152694 335.0,387.0988190223718 559.9999999999999,383 785.0,278.22738287306674 1010.0,170.88586164483195" stroke="#aac5da" fill="none" stroke-width="1.6" stroke-dasharray="none" opacity="0.8"/>
+<polyline points="110.0,467.25867193778754 335.0,426.9444353019221 559.9999999999999,383 785.0,336.63080625760904 1010.0,288.4598084326153" stroke="#f3a367" fill="none" stroke-width="3" stroke-dasharray="none" opacity="1"/>
+<polyline points="110.0,482.00404156274067 335.0,432.79470315122535 559.9999999999999,383 785.0,332.6100299024554 1010.0,281.6146756873238" stroke="#85dcfa" fill="none" stroke-width="3" stroke-dasharray="none" opacity="1"/>
+<polyline points="110.0,399.8775382460053 335.0,391.4472262485881 559.9999999999999,383 785.0,374.5358114785313 1010.0,366.05461241968146" stroke="#a9cf93" fill="none" stroke-width="3" stroke-dasharray="none" opacity="1"/>
+<polyline points="82,723 146,723" stroke="#fff" fill="none" stroke-width="3" stroke-dasharray="none" opacity="1"/>
+<text x="160" y="730" font-size="18" font-family="sans-serif" fill="#dce6eb" text-anchor="start">Redrawn, ratio 1.75</text>
+<polyline points="110.0,504.5914566258941 335.0,444.279596019898 559.9999999999999,383 785.0,379.7569572100592 1010.0,376.5111006706393" stroke="#aac5da" fill="none" stroke-width="1.6" stroke-dasharray="7,6" opacity="0.8"/>
+<polyline points="110.0,389.4776595836306 335.0,386.24023285526914 559.9999999999999,383 785.0,320.7281382157296 1010.0,257.4386214310896" stroke="#aac5da" fill="none" stroke-width="1.6" stroke-dasharray="7,6" opacity="0.8"/>
+<polyline points="110.0,433.1928145923305 335.0,409.13498456980346 559.9999999999999,383 785.0,355.52294604357644 1010.0,327.0859474150059" stroke="#f3a367" fill="none" stroke-width="3" stroke-dasharray="7,6" opacity="1"/>
+<polyline points="110.0,440.99504085915737 335.0,412.10891931629726 559.9999999999999,383 785.0,353.66558184707833 1010.0,324.1029188570692" stroke="#85dcfa" fill="none" stroke-width="3" stroke-dasharray="7,6" opacity="1"/>
+<polyline points="110.0,396.29011149876715 335.0,389.6508906985873 559.9999999999999,383 785.0,376.33740721464096 1010.0,369.6630801416202" stroke="#a9cf93" fill="none" stroke-width="3" stroke-dasharray="7,6" opacity="1"/>
+<polyline points="552,723 616,723" stroke="#fff" fill="none" stroke-width="3" stroke-dasharray="7,6" opacity="1"/>
+<text x="630" y="730" font-size="18" font-family="sans-serif" fill="#dce6eb" text-anchor="start">Inferred original throat</text>
+<text x="82" y="692" font-size="20" font-family="sans-serif" fill="#f3a367" text-anchor="start">Labyrinth bypass</text>
+<text x="412" y="692" font-size="20" font-family="sans-serif" fill="#85dcfa" text-anchor="start">Restriction with mixing</text>
+<text x="742" y="692" font-size="20" font-family="sans-serif" fill="#a9cf93" text-anchor="start">Static slope transfer</text>
+<text x="80" y="763" font-size="13" font-family="sans-serif" fill="#9db4c6" text-anchor="start">Unproven transfer  ·  geometry SHA-256  75fcca448bd53b7c8c94fb6d5a2a628a3319a7e2f4d6eeaedf858883b31fb0c9</text>
+<circle cx="560.0000000000001" cy="383.0" r="5" stroke="#ffd997" fill="#ffd997" stroke-width="2"/>
+<circle cx="560.0000000000001" cy="383.0" r="4" stroke="#ffd997" fill="#091520" stroke-width="2"/>
+<circle cx="785.0" cy="333.4693645676505" r="5" stroke="#ffd997" fill="#ffd997" stroke-width="2"/>
+<circle cx="785.0" cy="344.03527405698674" r="4" stroke="#ffd997" fill="#091520" stroke-width="2"/>
+<circle cx="335.0" cy="430.93742862480417" r="5" stroke="#ffd997" fill="#ffd997" stroke-width="2"/>
+<circle cx="335.0" cy="420.76533516320865" r="4" stroke="#ffd997" fill="#091520" stroke-width="2"/>
+<circle cx="110.0" cy="476.0277919003245" r="5" stroke="#ffd997" fill="#ffd997" stroke-width="2"/>
+<circle cx="110.0" cy="456.33687663965475" r="4" stroke="#ffd997" fill="#091520" stroke-width="2"/>
+<circle cx="1010.0" cy="283.29595102866574" r="5" stroke="#ffd997" fill="#ffd997" stroke-width="2"/>
+<circle cx="1010.0" cy="304.62179606895484" r="4" stroke="#ffd997" fill="#091520" stroke-width="2"/>
+<text x="989" y="692" font-size="18" font-family="sans-serif" fill="#ffd997" text-anchor="start">● ○   Cavity CFD</text>
+<text x="989" y="724" font-size="15" font-family="sans-serif" fill="#ffd997" text-anchor="start">Solid / open</text>
+</svg>

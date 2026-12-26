@@ -1,0 +1,870 @@
+[
+  {
+    "group": "seal",
+    "case": [
+      0.13,
+      1.3
+    ],
+    "name": "flow",
+    "units": "s sqrt(K)/m",
+    "forecast": 0.017223959519308878,
+    "low": 0.013779167615447103,
+    "high": 0.020668751423170654,
+    "allowance": 0.1,
+    "metric": "relative"
+  },
+  {
+    "group": "seal",
+    "case": [
+      0.13,
+      2.0
+    ],
+    "name": "flow",
+    "units": "s sqrt(K)/m",
+    "forecast": 0.022247213809375502,
+    "low": 0.017797771047500403,
+    "high": 0.0266966565712506,
+    "allowance": 0.1,
+    "metric": "relative"
+  },
+  {
+    "group": "seal",
+    "case": [
+      0.25,
+      1.3
+    ],
+    "name": "flow",
+    "units": "s sqrt(K)/m",
+    "forecast": 0.01909048057661905,
+    "low": 0.015272384461295242,
+    "high": 0.02290857669194286,
+    "allowance": 0.1,
+    "metric": "relative"
+  },
+  {
+    "group": "seal",
+    "case": [
+      0.25,
+      2.0
+    ],
+    "name": "flow",
+    "units": "s sqrt(K)/m",
+    "forecast": 0.024658093432909783,
+    "low": 0.019726474746327827,
+    "high": 0.02958971211949174,
+    "allowance": 0.1,
+    "metric": "relative"
+  },
+  {
+    "group": "seal",
+    "case": [
+      0.51,
+      1.3
+    ],
+    "name": "flow",
+    "units": "s sqrt(K)/m",
+    "forecast": 0.020861269429357034,
+    "low": 0.01668901554348563,
+    "high": 0.02503352331522844,
+    "allowance": 0.1,
+    "metric": "relative"
+  },
+  {
+    "group": "seal",
+    "case": [
+      0.51,
+      2.0
+    ],
+    "name": "flow",
+    "units": "s sqrt(K)/m",
+    "forecast": 0.026945321185271653,
+    "low": 0.021556256948217323,
+    "high": 0.03233438542232598,
+    "allowance": 0.1,
+    "metric": "relative"
+  },
+  {
+    "group": "water",
+    "case": [
+      523,
+      25
+    ],
+    "name": "y",
+    "units": "mol/mol",
+    "forecast": 0.19221183192617258,
+    "low": 0.1586445475363778,
+    "high": 0.2575310100815798,
+    "allowance": 0.2,
+    "metric": "relative"
+  },
+  {
+    "group": "water",
+    "case": [
+      573,
+      25
+    ],
+    "name": "y",
+    "units": "mol/mol",
+    "forecast": 0.4387542056900087,
+    "low": 0.3427908573748835,
+    "high": 0.5080949428965177,
+    "allowance": 0.2,
+    "metric": "relative"
+  },
+  {
+    "group": "untwisted",
+    "case": [
+      0.4,
+      1.4
+    ],
+    "name": "efficiency",
+    "units": "percent",
+    "forecast": 67.32392644704557,
+    "low": 58.323926447045565,
+    "high": 76.32392644704557,
+    "allowance": 3,
+    "metric": "absolute"
+  },
+  {
+    "group": "untwisted",
+    "case": [
+      0.4,
+      1.4
+    ],
+    "name": "flow",
+    "units": "kg/s",
+    "forecast": 0.9386087436224676,
+    "low": 0.8635200441326703,
+    "high": 1.0136974431122652,
+    "allowance": 0.03,
+    "metric": "relative"
+  },
+  {
+    "group": "untwisted",
+    "case": [
+      0.4,
+      1.4
+    ],
+    "name": "angle",
+    "units": "degree",
+    "forecast": -38.773590032780774,
+    "low": -50.773590032780774,
+    "high": -26.773590032780774,
+    "allowance": 4,
+    "metric": "absolute"
+  },
+  {
+    "group": "untwisted",
+    "case": [
+      0.4,
+      2.2
+    ],
+    "name": "efficiency",
+    "units": "percent",
+    "forecast": 50.627308741849106,
+    "low": 41.627308741849106,
+    "high": 59.627308741849106,
+    "allowance": 3,
+    "metric": "absolute"
+  },
+  {
+    "group": "untwisted",
+    "case": [
+      0.4,
+      2.2
+    ],
+    "name": "flow",
+    "units": "kg/s",
+    "forecast": 1.2309129488667474,
+    "low": 1.1324399129574076,
+    "high": 1.3293859847760874,
+    "allowance": 0.03,
+    "metric": "relative"
+  },
+  {
+    "group": "untwisted",
+    "case": [
+      0.4,
+      2.2
+    ],
+    "name": "angle",
+    "units": "degree",
+    "forecast": -51.61361930276232,
+    "low": -63.61361930276232,
+    "high": -39.61361930276232,
+    "allowance": 4,
+    "metric": "absolute"
+  },
+  {
+    "group": "untwisted",
+    "case": [
+      0.4,
+      2.8
+    ],
+    "name": "efficiency",
+    "units": "percent",
+    "forecast": 46.104339638136125,
+    "low": 37.104339638136125,
+    "high": 55.104339638136125,
+    "allowance": 3,
+    "metric": "absolute"
+  },
+  {
+    "group": "untwisted",
+    "case": [
+      0.4,
+      2.8
+    ],
+    "name": "flow",
+    "units": "kg/s",
+    "forecast": 1.2371025361048182,
+    "low": 1.1381343332164329,
+    "high": 1.3360707389932038,
+    "allowance": 0.03,
+    "metric": "relative"
+  },
+  {
+    "group": "untwisted",
+    "case": [
+      0.4,
+      2.8
+    ],
+    "name": "angle",
+    "units": "degree",
+    "forecast": -51.55176752747273,
+    "low": -63.55176752747273,
+    "high": -39.55176752747273,
+    "allowance": 4,
+    "metric": "absolute"
+  },
+  {
+    "group": "untwisted",
+    "case": [
+      0.7,
+      1.4
+    ],
+    "name": "efficiency",
+    "units": "percent",
+    "forecast": 86.48730479112406,
+    "low": 77.48730479112406,
+    "high": 95.48730479112406,
+    "allowance": 3,
+    "metric": "absolute"
+  },
+  {
+    "group": "untwisted",
+    "case": [
+      0.7,
+      1.4
+    ],
+    "name": "flow",
+    "units": "kg/s",
+    "forecast": 0.9678953614219947,
+    "low": 0.8904637325082352,
+    "high": 1.0453269903357543,
+    "allowance": 0.03,
+    "metric": "relative"
+  },
+  {
+    "group": "untwisted",
+    "case": [
+      0.7,
+      1.4
+    ],
+    "name": "angle",
+    "units": "degree",
+    "forecast": -10.534705976089263,
+    "low": -22.534705976089263,
+    "high": 1.4652940239107366,
+    "allowance": 4,
+    "metric": "absolute"
+  },
+  {
+    "group": "untwisted",
+    "case": [
+      0.7,
+      2.2
+    ],
+    "name": "efficiency",
+    "units": "percent",
+    "forecast": 74.3611270437462,
+    "low": 65.3611270437462,
+    "high": 83.3611270437462,
+    "allowance": 3,
+    "metric": "absolute"
+  },
+  {
+    "group": "untwisted",
+    "case": [
+      0.7,
+      2.2
+    ],
+    "name": "flow",
+    "units": "kg/s",
+    "forecast": 1.25338810619277,
+    "low": 1.1531170576973486,
+    "high": 1.3536591546881918,
+    "allowance": 0.03,
+    "metric": "relative"
+  },
+  {
+    "group": "untwisted",
+    "case": [
+      0.7,
+      2.2
+    ],
+    "name": "angle",
+    "units": "degree",
+    "forecast": -45.66937069359803,
+    "low": -57.66937069359803,
+    "high": -33.66937069359803,
+    "allowance": 4,
+    "metric": "absolute"
+  },
+  {
+    "group": "untwisted",
+    "case": [
+      0.7,
+      2.8
+    ],
+    "name": "efficiency",
+    "units": "percent",
+    "forecast": 69.41527678227672,
+    "low": 60.41527678227672,
+    "high": 78.41527678227672,
+    "allowance": 3,
+    "metric": "absolute"
+  },
+  {
+    "group": "untwisted",
+    "case": [
+      0.7,
+      2.8
+    ],
+    "name": "flow",
+    "units": "kg/s",
+    "forecast": 1.2594672452646956,
+    "low": 1.15870986564352,
+    "high": 1.3602246248858714,
+    "allowance": 0.03,
+    "metric": "relative"
+  },
+  {
+    "group": "untwisted",
+    "case": [
+      0.7,
+      2.8
+    ],
+    "name": "angle",
+    "units": "degree",
+    "forecast": -45.44334248233696,
+    "low": -57.44334248233696,
+    "high": -33.44334248233696,
+    "allowance": 4,
+    "metric": "absolute"
+  },
+  {
+    "group": "untwisted",
+    "case": [
+      1.1,
+      1.4
+    ],
+    "name": "efficiency",
+    "units": "percent",
+    "forecast": 70.26572059495449,
+    "low": 61.26572059495449,
+    "high": 79.26572059495449,
+    "allowance": 3,
+    "metric": "absolute"
+  },
+  {
+    "group": "untwisted",
+    "case": [
+      1.1,
+      1.4
+    ],
+    "name": "flow",
+    "units": "kg/s",
+    "forecast": 1.0289039670122218,
+    "low": 0.9465916496512441,
+    "high": 1.1112162843731996,
+    "allowance": 0.03,
+    "metric": "relative"
+  },
+  {
+    "group": "untwisted",
+    "case": [
+      1.1,
+      1.4
+    ],
+    "name": "angle",
+    "units": "degree",
+    "forecast": 24.020463326693875,
+    "low": 12.020463326693875,
+    "high": 36.02046332669387,
+    "allowance": 4,
+    "metric": "absolute"
+  },
+  {
+    "group": "untwisted",
+    "case": [
+      1.1,
+      2.2
+    ],
+    "name": "efficiency",
+    "units": "percent",
+    "forecast": 87.02400044028936,
+    "low": 78.02400044028936,
+    "high": 96.02400044028936,
+    "allowance": 3,
+    "metric": "absolute"
+  },
+  {
+    "group": "untwisted",
+    "case": [
+      1.1,
+      2.2
+    ],
+    "name": "flow",
+    "units": "kg/s",
+    "forecast": 1.3010778944462824,
+    "low": 1.19699166289058,
+    "high": 1.4051641260019851,
+    "allowance": 0.03,
+    "metric": "relative"
+  },
+  {
+    "group": "untwisted",
+    "case": [
+      1.1,
+      2.2
+    ],
+    "name": "angle",
+    "units": "degree",
+    "forecast": -33.111964767532086,
+    "low": -45.111964767532086,
+    "high": -21.111964767532086,
+    "allowance": 4,
+    "metric": "absolute"
+  },
+  {
+    "group": "untwisted",
+    "case": [
+      1.1,
+      2.8
+    ],
+    "name": "efficiency",
+    "units": "percent",
+    "forecast": 85.47343619518213,
+    "low": 76.47343619518213,
+    "high": 94.47343619518213,
+    "allowance": 3,
+    "metric": "absolute"
+  },
+  {
+    "group": "untwisted",
+    "case": [
+      1.1,
+      2.8
+    ],
+    "name": "flow",
+    "units": "kg/s",
+    "forecast": 1.3069352258493585,
+    "low": 1.20238040778141,
+    "high": 1.4114900439173073,
+    "allowance": 0.03,
+    "metric": "relative"
+  },
+  {
+    "group": "untwisted",
+    "case": [
+      1.1,
+      2.8
+    ],
+    "name": "angle",
+    "units": "degree",
+    "forecast": -36.419690938355764,
+    "low": -48.419690938355764,
+    "high": -24.419690938355764,
+    "allowance": 4,
+    "metric": "absolute"
+  },
+  {
+    "group": "twisted",
+    "case": [
+      0.4,
+      1.4
+    ],
+    "name": "efficiency",
+    "units": "percent",
+    "forecast": 68.0195812553388,
+    "low": 59.01958125533881,
+    "high": 77.0195812553388,
+    "allowance": 3,
+    "metric": "absolute"
+  },
+  {
+    "group": "twisted",
+    "case": [
+      0.4,
+      1.4
+    ],
+    "name": "flow",
+    "units": "kg/s",
+    "forecast": 0.9386087436224676,
+    "low": 0.8635200441326703,
+    "high": 1.0136974431122652,
+    "allowance": 0.03,
+    "metric": "relative"
+  },
+  {
+    "group": "twisted",
+    "case": [
+      0.4,
+      1.4
+    ],
+    "name": "angle",
+    "units": "degree",
+    "forecast": -38.75257290403576,
+    "low": -50.75257290403576,
+    "high": -26.75257290403576,
+    "allowance": 4,
+    "metric": "absolute"
+  },
+  {
+    "group": "twisted",
+    "case": [
+      0.4,
+      2.2
+    ],
+    "name": "efficiency",
+    "units": "percent",
+    "forecast": 51.15043822368223,
+    "low": 42.15043822368223,
+    "high": 60.15043822368223,
+    "allowance": 3,
+    "metric": "absolute"
+  },
+  {
+    "group": "twisted",
+    "case": [
+      0.4,
+      2.2
+    ],
+    "name": "flow",
+    "units": "kg/s",
+    "forecast": 1.2309129488667474,
+    "low": 1.1324399129574076,
+    "high": 1.3293859847760874,
+    "allowance": 0.03,
+    "metric": "relative"
+  },
+  {
+    "group": "twisted",
+    "case": [
+      0.4,
+      2.2
+    ],
+    "name": "angle",
+    "units": "degree",
+    "forecast": -51.60942995185169,
+    "low": -63.60942995185169,
+    "high": -39.60942995185169,
+    "allowance": 4,
+    "metric": "absolute"
+  },
+  {
+    "group": "twisted",
+    "case": [
+      0.4,
+      2.8
+    ],
+    "name": "efficiency",
+    "units": "percent",
+    "forecast": 46.58073350351297,
+    "low": 37.58073350351297,
+    "high": 55.58073350351297,
+    "allowance": 3,
+    "metric": "absolute"
+  },
+  {
+    "group": "twisted",
+    "case": [
+      0.4,
+      2.8
+    ],
+    "name": "flow",
+    "units": "kg/s",
+    "forecast": 1.2371025361048182,
+    "low": 1.1381343332164329,
+    "high": 1.3360707389932038,
+    "allowance": 0.03,
+    "metric": "relative"
+  },
+  {
+    "group": "twisted",
+    "case": [
+      0.4,
+      2.8
+    ],
+    "name": "angle",
+    "units": "degree",
+    "forecast": -51.54681462797324,
+    "low": -63.54681462797324,
+    "high": -39.54681462797324,
+    "allowance": 4,
+    "metric": "absolute"
+  },
+  {
+    "group": "twisted",
+    "case": [
+      0.7,
+      1.4
+    ],
+    "name": "efficiency",
+    "units": "percent",
+    "forecast": 87.38097384177863,
+    "low": 78.38097384177863,
+    "high": 96.38097384177863,
+    "allowance": 3,
+    "metric": "absolute"
+  },
+  {
+    "group": "twisted",
+    "case": [
+      0.7,
+      1.4
+    ],
+    "name": "flow",
+    "units": "kg/s",
+    "forecast": 0.9678953614219947,
+    "low": 0.8904637325082352,
+    "high": 1.0453269903357543,
+    "allowance": 0.03,
+    "metric": "relative"
+  },
+  {
+    "group": "twisted",
+    "case": [
+      0.7,
+      1.4
+    ],
+    "name": "angle",
+    "units": "degree",
+    "forecast": -10.460919150595197,
+    "low": -22.460919150595196,
+    "high": 1.5390808494048027,
+    "allowance": 4,
+    "metric": "absolute"
+  },
+  {
+    "group": "twisted",
+    "case": [
+      0.7,
+      2.2
+    ],
+    "name": "efficiency",
+    "units": "percent",
+    "forecast": 75.12949689838881,
+    "low": 66.12949689838881,
+    "high": 84.12949689838881,
+    "allowance": 3,
+    "metric": "absolute"
+  },
+  {
+    "group": "twisted",
+    "case": [
+      0.7,
+      2.2
+    ],
+    "name": "flow",
+    "units": "kg/s",
+    "forecast": 1.25338810619277,
+    "low": 1.1531170576973486,
+    "high": 1.3536591546881918,
+    "allowance": 0.03,
+    "metric": "relative"
+  },
+  {
+    "group": "twisted",
+    "case": [
+      0.7,
+      2.2
+    ],
+    "name": "angle",
+    "units": "degree",
+    "forecast": -45.65666676286384,
+    "low": -57.65666676286384,
+    "high": -33.65666676286384,
+    "allowance": 4,
+    "metric": "absolute"
+  },
+  {
+    "group": "twisted",
+    "case": [
+      0.7,
+      2.8
+    ],
+    "name": "efficiency",
+    "units": "percent",
+    "forecast": 70.13254141033697,
+    "low": 61.13254141033697,
+    "high": 79.13254141033697,
+    "allowance": 3,
+    "metric": "absolute"
+  },
+  {
+    "group": "twisted",
+    "case": [
+      0.7,
+      2.8
+    ],
+    "name": "flow",
+    "units": "kg/s",
+    "forecast": 1.2594672452646956,
+    "low": 1.15870986564352,
+    "high": 1.3602246248858714,
+    "allowance": 0.03,
+    "metric": "relative"
+  },
+  {
+    "group": "twisted",
+    "case": [
+      0.7,
+      2.8
+    ],
+    "name": "angle",
+    "units": "degree",
+    "forecast": -45.4275724831874,
+    "low": -57.4275724831874,
+    "high": -33.4275724831874,
+    "allowance": 4,
+    "metric": "absolute"
+  },
+  {
+    "group": "twisted",
+    "case": [
+      1.1,
+      1.4
+    ],
+    "name": "efficiency",
+    "units": "percent",
+    "forecast": 70.99177281694597,
+    "low": 61.99177281694597,
+    "high": 79.99177281694597,
+    "allowance": 3,
+    "metric": "absolute"
+  },
+  {
+    "group": "twisted",
+    "case": [
+      1.1,
+      1.4
+    ],
+    "name": "flow",
+    "units": "kg/s",
+    "forecast": 1.0289039670122218,
+    "low": 0.9465916496512441,
+    "high": 1.1112162843731996,
+    "allowance": 0.03,
+    "metric": "relative"
+  },
+  {
+    "group": "twisted",
+    "case": [
+      1.1,
+      1.4
+    ],
+    "name": "angle",
+    "units": "degree",
+    "forecast": 24.089236896159285,
+    "low": 12.089236896159285,
+    "high": 36.089236896159285,
+    "allowance": 4,
+    "metric": "absolute"
+  },
+  {
+    "group": "twisted",
+    "case": [
+      1.1,
+      2.2
+    ],
+    "name": "efficiency",
+    "units": "percent",
+    "forecast": 87.92321514059086,
+    "low": 78.92321514059086,
+    "high": 96.92321514059086,
+    "allowance": 3,
+    "metric": "absolute"
+  },
+  {
+    "group": "twisted",
+    "case": [
+      1.1,
+      2.2
+    ],
+    "name": "flow",
+    "units": "kg/s",
+    "forecast": 1.3010778944462824,
+    "low": 1.19699166289058,
+    "high": 1.4051641260019851,
+    "allowance": 0.03,
+    "metric": "relative"
+  },
+  {
+    "group": "twisted",
+    "case": [
+      1.1,
+      2.2
+    ],
+    "name": "angle",
+    "units": "degree",
+    "forecast": -32.89101524945263,
+    "low": -44.89101524945263,
+    "high": -20.89101524945263,
+    "allowance": 4,
+    "metric": "absolute"
+  },
+  {
+    "group": "twisted",
+    "case": [
+      1.1,
+      2.8
+    ],
+    "name": "efficiency",
+    "units": "percent",
+    "forecast": 86.35662899168804,
+    "low": 77.35662899168804,
+    "high": 95.35662899168804,
+    "allowance": 3,
+    "metric": "absolute"
+  },
+  {
+    "group": "twisted",
+    "case": [
+      1.1,
+      2.8
+    ],
+    "name": "flow",
+    "units": "kg/s",
+    "forecast": 1.3069352258493585,
+    "low": 1.20238040778141,
+    "high": 1.4114900439173073,
+    "allowance": 0.03,
+    "metric": "relative"
+  },
+  {
+    "group": "twisted",
+    "case": [
+      1.1,
+      2.8
+    ],
+    "name": "angle",
+    "units": "degree",
+    "forecast": -36.3844351285913,
+    "low": -48.3844351285913,
+    "high": -24.3844351285913,
+    "allowance": 4,
+    "metric": "absolute"
+  }
+]

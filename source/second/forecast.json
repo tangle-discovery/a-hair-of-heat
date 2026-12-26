@@ -1,0 +1,497 @@
+[
+  {
+    "group": "ETC9-268",
+    "case": [
+      3.0,
+      1.3
+    ],
+    "name": "flow",
+    "units": "s sqrt(K)/m",
+    "forecast": 0.015378401,
+    "low": 0.010457312,
+    "high": 0.020299489,
+    "allowance": 0.1,
+    "metric": "relative",
+    "strict": 0.1
+  },
+  {
+    "group": "ETC9-268",
+    "case": [
+      3.0,
+      2.0
+    ],
+    "name": "flow",
+    "units": "s sqrt(K)/m",
+    "forecast": 0.02051254,
+    "low": 0.013948527,
+    "high": 0.027076553,
+    "allowance": 0.1,
+    "metric": "relative",
+    "strict": 0.1
+  },
+  {
+    "group": "ETC9-268",
+    "case": [
+      4.5,
+      1.3
+    ],
+    "name": "flow",
+    "units": "s sqrt(K)/m",
+    "forecast": 0.016218125,
+    "low": 0.011028325,
+    "high": 0.021407925,
+    "allowance": 0.1,
+    "metric": "relative",
+    "strict": 0.1
+  },
+  {
+    "group": "ETC9-268",
+    "case": [
+      4.5,
+      2.0
+    ],
+    "name": "flow",
+    "units": "s sqrt(K)/m",
+    "forecast": 0.021632609,
+    "low": 0.014710174,
+    "high": 0.028555044,
+    "allowance": 0.1,
+    "metric": "relative",
+    "strict": 0.1
+  },
+  {
+    "group": "ETC9-268",
+    "case": [
+      6.0,
+      1.3
+    ],
+    "name": "flow",
+    "units": "s sqrt(K)/m",
+    "forecast": 0.016704847,
+    "low": 0.011359296,
+    "high": 0.022050399,
+    "allowance": 0.1,
+    "metric": "relative",
+    "strict": 0.1
+  },
+  {
+    "group": "ETC9-268",
+    "case": [
+      6.0,
+      2.0
+    ],
+    "name": "flow",
+    "units": "s sqrt(K)/m",
+    "forecast": 0.022281827,
+    "low": 0.015151642,
+    "high": 0.029412011,
+    "allowance": 0.1,
+    "metric": "relative",
+    "strict": 0.1
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      0.5,
+      1.4
+    ],
+    "name": "flow",
+    "units": "kg/s",
+    "forecast": 2.130889782,
+    "low": 1.939109702,
+    "high": 2.322669863,
+    "allowance": 0.03,
+    "metric": "relative",
+    "strict": 0.02
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      0.5,
+      1.4
+    ],
+    "name": "efficiency",
+    "units": "percent",
+    "forecast": 82.807343867,
+    "low": 74.807343867,
+    "high": 90.807343867,
+    "allowance": 3,
+    "metric": "absolute",
+    "strict": 2
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      0.5,
+      1.4
+    ],
+    "name": "angle",
+    "units": "degree",
+    "forecast": -26.390669026,
+    "low": -48.390669026,
+    "high": -4.390669026,
+    "allowance": 4,
+    "metric": "absolute",
+    "strict": 3
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      0.5,
+      1.7
+    ],
+    "name": "flow",
+    "units": "kg/s",
+    "forecast": 2.281260284,
+    "low": 2.075946858,
+    "high": 2.486573709,
+    "allowance": 0.03,
+    "metric": "relative",
+    "strict": 0.02
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      0.5,
+      1.7
+    ],
+    "name": "efficiency",
+    "units": "percent",
+    "forecast": 74.79297392,
+    "low": 66.79297392,
+    "high": 82.79297392,
+    "allowance": 3,
+    "metric": "absolute",
+    "strict": 2
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      0.5,
+      1.7
+    ],
+    "name": "angle",
+    "units": "degree",
+    "forecast": -34.951601952,
+    "low": -56.951601952,
+    "high": -12.951601952,
+    "allowance": 4,
+    "metric": "absolute",
+    "strict": 3
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      0.5,
+      2.0
+    ],
+    "name": "flow",
+    "units": "kg/s",
+    "forecast": 2.297693205,
+    "low": 2.090900817,
+    "high": 2.504485593,
+    "allowance": 0.03,
+    "metric": "relative",
+    "strict": 0.02
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      0.5,
+      2.0
+    ],
+    "name": "efficiency",
+    "units": "percent",
+    "forecast": 69.962815838,
+    "low": 61.962815838,
+    "high": 77.962815838,
+    "allowance": 3,
+    "metric": "absolute",
+    "strict": 2
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      0.5,
+      2.0
+    ],
+    "name": "angle",
+    "units": "degree",
+    "forecast": -38.860530744,
+    "low": -60.860530744,
+    "high": -16.860530744,
+    "allowance": 4,
+    "metric": "absolute",
+    "strict": 3
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      0.7,
+      1.4
+    ],
+    "name": "flow",
+    "units": "kg/s",
+    "forecast": 2.113798154,
+    "low": 1.92355632,
+    "high": 2.304039988,
+    "allowance": 0.03,
+    "metric": "relative",
+    "strict": 0.02
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      0.7,
+      1.4
+    ],
+    "name": "efficiency",
+    "units": "percent",
+    "forecast": 90.798914402,
+    "low": 82.798914402,
+    "high": 98.798914402,
+    "allowance": 3,
+    "metric": "absolute",
+    "strict": 2
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      0.7,
+      1.4
+    ],
+    "name": "angle",
+    "units": "degree",
+    "forecast": -4.538015123,
+    "low": -26.538015123,
+    "high": 17.461984877,
+    "allowance": 4,
+    "metric": "absolute",
+    "strict": 3
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      0.7,
+      1.7
+    ],
+    "name": "flow",
+    "units": "kg/s",
+    "forecast": 2.269531877,
+    "low": 2.065274008,
+    "high": 2.473789746,
+    "allowance": 0.03,
+    "metric": "relative",
+    "strict": 0.02
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      0.7,
+      1.7
+    ],
+    "name": "efficiency",
+    "units": "percent",
+    "forecast": 86.684639717,
+    "low": 78.684639717,
+    "high": 94.684639717,
+    "allowance": 3,
+    "metric": "absolute",
+    "strict": 2
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      0.7,
+      1.7
+    ],
+    "name": "angle",
+    "units": "degree",
+    "forecast": -19.73933256,
+    "low": -41.73933256,
+    "high": 2.26066744,
+    "allowance": 4,
+    "metric": "absolute",
+    "strict": 3
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      0.7,
+      2.0
+    ],
+    "name": "flow",
+    "units": "kg/s",
+    "forecast": 2.286615923,
+    "low": 2.08082049,
+    "high": 2.492411356,
+    "allowance": 0.03,
+    "metric": "relative",
+    "strict": 0.02
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      0.7,
+      2.0
+    ],
+    "name": "efficiency",
+    "units": "percent",
+    "forecast": 82.806008786,
+    "low": 74.806008786,
+    "high": 90.806008786,
+    "allowance": 3,
+    "metric": "absolute",
+    "strict": 2
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      0.7,
+      2.0
+    ],
+    "name": "angle",
+    "units": "degree",
+    "forecast": -26.777440407,
+    "low": -48.777440407,
+    "high": -4.777440407,
+    "allowance": 4,
+    "metric": "absolute",
+    "strict": 3
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      1.0,
+      1.4
+    ],
+    "name": "flow",
+    "units": "kg/s",
+    "forecast": 2.088160712,
+    "low": 1.900226248,
+    "high": 2.276095176,
+    "allowance": 0.03,
+    "metric": "relative",
+    "strict": 0.02
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      1.0,
+      1.4
+    ],
+    "name": "efficiency",
+    "units": "percent",
+    "forecast": 90.862539415,
+    "low": 82.862539415,
+    "high": 98.862539415,
+    "allowance": 3,
+    "metric": "absolute",
+    "strict": 2
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      1.0,
+      1.4
+    ],
+    "name": "angle",
+    "units": "degree",
+    "forecast": 28.66713081,
+    "low": 6.66713081,
+    "high": 50.66713081,
+    "allowance": 4,
+    "metric": "absolute",
+    "strict": 3
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      1.0,
+      1.7
+    ],
+    "name": "flow",
+    "units": "kg/s",
+    "forecast": 2.251939268,
+    "low": 2.049264733,
+    "high": 2.454613802,
+    "allowance": 0.03,
+    "metric": "relative",
+    "strict": 0.02
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      1.0,
+      1.7
+    ],
+    "name": "efficiency",
+    "units": "percent",
+    "forecast": 90.990239599,
+    "low": 82.990239599,
+    "high": 98.990239599,
+    "allowance": 3,
+    "metric": "absolute",
+    "strict": 2
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      1.0,
+      1.7
+    ],
+    "name": "angle",
+    "units": "degree",
+    "forecast": 8.337511563,
+    "low": -13.662488437,
+    "high": 30.337511563,
+    "allowance": 4,
+    "metric": "absolute",
+    "strict": 3
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      1.0,
+      2.0
+    ],
+    "name": "flow",
+    "units": "kg/s",
+    "forecast": 2.27,
+    "low": 2.0657,
+    "high": 2.4743,
+    "allowance": 0.03,
+    "metric": "relative",
+    "strict": 0.02
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      1.0,
+      2.0
+    ],
+    "name": "efficiency",
+    "units": "percent",
+    "forecast": 90.923635893,
+    "low": 82.923635893,
+    "high": 98.923635893,
+    "allowance": 3,
+    "metric": "absolute",
+    "strict": 2
+  },
+  {
+    "group": "NASA-19740018139",
+    "case": [
+      1.0,
+      2.0
+    ],
+    "name": "angle",
+    "units": "degree",
+    "forecast": -2.90679868,
+    "low": -24.90679868,
+    "high": 19.09320132,
+    "allowance": 4,
+    "metric": "absolute",
+    "strict": 3
+  }
+]

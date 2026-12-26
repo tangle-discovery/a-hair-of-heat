@@ -1,0 +1,98 @@
+[
+  {
+    "id": "ox_gas_in",
+    "kind": "fluid",
+    "side": "in",
+    "frame": "stationary, upstream total quantities, positive into stage",
+    "ranges": {
+      "p_Pa": [
+        44275000.0,
+        44275000.0
+      ],
+      "T_K": [
+        546.0945281497673,
+        546.0945281497673
+      ],
+      "mass_kg_s": [
+        362.9982390779254,
+        362.9982390779254
+      ]
+    },
+    "uncertainty": "Calculated redrawn reference only. Physical uncertainty unknown. Guessed efficiency, bypass and reserves.",
+    "origin": "response.json redrawn zero loss row, layout.json",
+    "test": "python reference.py",
+    "geometry_sha256": "75fcca448bd53b7c8c94fb6d5a2a628a3319a7e2f4d6eeaedf858883b31fb0c9"
+  },
+  {
+    "id": "ox_gas_out",
+    "kind": "fluid",
+    "side": "out",
+    "frame": "stationary, mixed total quantities, positive out of stage",
+    "ranges": {
+      "p_Pa": [
+        25300000,
+        25300000
+      ],
+      "T_K": [
+        486.6675508502646,
+        486.6675508502646
+      ],
+      "mass_kg_s": [
+        362.9982390779254,
+        362.9982390779254
+      ]
+    },
+    "uncertainty": "Calculated redrawn reference only. Physical uncertainty unknown. Guessed efficiency, bypass and reserves.",
+    "origin": "reference.log layout Eo, no external bleed",
+    "test": "python reference.py",
+    "geometry_sha256": "75fcca448bd53b7c8c94fb6d5a2a628a3319a7e2f4d6eeaedf858883b31fb0c9"
+  },
+  {
+    "id": "shaft_out",
+    "kind": "shaft",
+    "side": "out",
+    "frame": "positive work leaving the oxygen turbine about the local axis",
+    "ranges": {
+      "omega_rad_s": [
+        2827.4333882308138,
+        2827.4333882308138
+      ],
+      "power_W": [
+        22791919.735917486,
+        22791919.735917486
+      ],
+      "torque_Nm": [
+        8060.992641166653,
+        8060.992641166653
+      ]
+    },
+    "uncertainty": "Calculated redrawn reference only. Physical uncertainty unknown. Guessed efficiency, bypass and reserves. Includes the reserve. The separate flow simulation missed this load.",
+    "origin": "reference.log layout A, layout.json",
+    "test": "python ports.py",
+    "geometry_sha256": "75fcca448bd53b7c8c94fb6d5a2a628a3319a7e2f4d6eeaedf858883b31fb0c9"
+  },
+  {
+    "id": "price",
+    "kind": "map",
+    "side": "out",
+    "frame": "change in oxygen inlet total temperature for +80 micrometres from 240 micrometres",
+    "ranges": {
+      "gap_domain_m": [
+        8e-05,
+        0.0004
+      ],
+      "parent_delta_K": [
+        0.1801690438855985,
+        3.459547876903912
+      ],
+      "redrawn_delta_K": [
+        0.22793810624852995,
+        5.820700951496292
+      ]
+    },
+    "uncertainty": "Full scenario extrema from three calculations. Grid test failed. No measured coverage.",
+    "origin": "hair.csv, price.md, Engine Teams inherited effective throat inferred from cycle point",
+    "test": "node sample.js && python ports.py",
+    "geometry_sha256": "75fcca448bd53b7c8c94fb6d5a2a628a3319a7e2f4d6eeaedf858883b31fb0c9"
+  }
+]

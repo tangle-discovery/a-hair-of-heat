@@ -1,0 +1,94 @@
+<style>
+#mist{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+#rainRecord{scroll-margin-top:42px}#story #wetRead{color:#b8e9ff;font-variant-numeric:tabular-nums;display:inline-block}
+</style>
+<script>
+const samples=__TRACE__,mist=document.createElement('canvas');
+mist.id='mist';document.body.insertBefore(mist,story);
+let phase=0,playing=0;
+function rainText(){
+ const more=btn('theLines','See all three limits ↗','sub');
+ const cases=[
+ ['First dew','517 to 547 K','The gas is cold enough to hold drops. They still need time to form.','Allow time for drops'],
+ ['First fog','513 to 517 K','In clean gas, drops take most of the blade passage to appear. A cold patch can do it first.','Go colder'],
+ ['A toll in fog','502 to 508 K','If the metal stays dry, the fire can fall further. The guessed cost of fog is 0 to 6.3 K.','Cool the metal'],
+ ['A wall on metal','535 to 576 K','A cooled surface can wet before the gas turns to fog. Even colder metal collects ice.','Back to first dew']
+ ];
+ const [k,t,s,b]=cases[phase];
+ return '<small>Redrawn throat · both shafts</small><h1>'+k+'</h1><div class=headline>'+t+'</div><p>'+s+'</p><div class=after><div class=sub id=wetRead>'+[
+ 'Blue arc · 5% cold patch · three models',
+ 'Clean gas · one part per million · guessed surface tension range',
+ 'Cold patch · replay slowed down',
+ 'Guessed cooling ratio 0.25 · three models'
+ ][phase]+'</div><br>'+btn('colder',b)+more+'<br>'+btn('daily','Today’s repair ↗','sub')+btn('mend','One point ↺','sub')+'</div>';
+}
+function replay(){
+ cancelAnimationFrame(playing);
+ const w=mist.width=innerWidth,h=mist.height=innerHeight,c=mist.getContext('2d');
+ if(page!=='rain')return;
+ if(phase<2||phase===3){
+   const P=wheel.project;
+   let path=new Path2D();
+   for(let i=0;i<=42;i++){
+     let a=.33+i*.028;let [x,y]=P(104*Math.cos(a),104*Math.sin(a),13+phase*6);
+     if(!i)path.moveTo(x,y);else path.lineTo(x,y)
+   }
+   c.strokeStyle='#061829bd';c.lineWidth=6;c.stroke(path);
+   c.strokeStyle='#a3e4ff';c.lineWidth=3;c.setLineDash(phase?[3,5]:[9,4]);c.stroke(path);
+   if(phase>0){
+     c.setLineDash([]);
+     for(let i=0;i<47;i++){
+       const a=.34+i*.025,r=(phase===3?124:104)+Math.sin(i*75)*(phase===3?1.7:5);
+       const [x,y]=P(r*Math.cos(a),r*Math.sin(a),phase===3?9:23+7*Math.cos(i*2));
+       const size=(phase===3?2.4:1.5)*(1+.65*Math.sin(i*1.72));
+       if(phase===3){
+         let g=c.createRadialGradient(x-size*.4,y-size*.4,.1,x,y,size);
+         g.addColorStop(0,'white');g.addColorStop(.45,'#b2eaff');g.addColorStop(.85,'#0c4056');g.addColorStop(1,'#b2eaff');
+         c.fillStyle=g;
+       }else c.fillStyle='#d7f6ffcd';
+       c.beginPath();c.arc(x,y,size,0,Math.PI*2);c.fill();
+     }
+   }
+   const [x,y]=P(104*Math.cos(.33),104*Math.sin(.33),13+phase*6);
+   c.fillStyle='#b2eaff';c.beginPath();c.arc(x,y,4,0,2*Math.PI);c.fill();
+   return;
+ }
+ if(phase!==2)return;
+ const onset=samples.findIndex(a=>a.w>=.0001);
+ const start=performance.now(), still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ function frame(t){
+   if(page!=='rain'||phase!==2){c.clearRect(0,0,w,h);return}
+   const u=still?1:Math.min(1,(t-start)/2650);
+   const idx=u<.24?onset*u/.24:onset+(samples.length-1-onset)*(u-.24)/.76;
+   const m=samples[Math.round(idx)];
+   c.clearRect(0,0,w,h);
+   const n=document.querySelector('#wetRead');
+   if(n)n.textContent='Cold patch · '+Math.round(m.t)+' µs · '+m.T.toFixed(0)+' K · '+(m.w<.0001?'Before fog':m.w<.01?Math.round(m.w*10000)+' ppm liquid':m.w.toFixed(3)+'% liquid');
+   if(m.w>=.0001){
+     const P=wheel.project,ref=P(0,0,12),a=P(0,110,12),R=Math.hypot(ref[0]-a[0],ref[1]-a[1]);
+     const q=Math.min(1,Math.sqrt(m.w/samples.at(-1).w));
+     for(let i=0;i<126;i++){
+       const phi=.25+1.45*((i*.6180339)%1), r=105+15*Math.sin(i*58),z=12+q*(35+29*Math.cos(i*17));
+       const [x,y]=P(Math.cos(phi)*r,Math.sin(phi)*r,z);
+       const size=R*(.12+.12*Math.cos(i*5)**2),g=c.createRadialGradient(x,y,0,x,y,size);
+       g.addColorStop(0,'rgba(212,237,249,'+q*.075+')');g.addColorStop(1,'rgba(185,222,240,0)');
+       c.fillStyle=g;c.fillRect(x-size,y-size,2*size,2*size);
+     }
+   }
+   if(u<1)playing=requestAnimationFrame(frame)
+ }
+ frame(start)
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.id==='theLines'){
+   const d=document.querySelector('#rainRecord'); d.open=true; evidence.showModal();d.scrollIntoView({block:'start'})
+ }
+ if(b.id==='seeRain'){phase=0;change('rain');replay()}
+ if(b.id==='colder'){phase=(phase+1)%4;render();replay()}
+ if(page!=='rain'&&mist.width)mist.width=0;
+});
+addEventListener('wheelchange',()=>{if(page!=='rain'&&mist.width)mist.width=0});
+addEventListener('wheeldrawn',()=>{if(page==='rain'&&phase!==2)replay()});
+addEventListener('resize',()=>{if(page==='rain')replay()});
+</script>

@@ -1,0 +1,6 @@
+CoolProp==8.1.0
+cantera==3.2.0
+numpy==2.4.4
+scipy==1.17.1
+mistune==3.3.2
+pandas==2.3.3

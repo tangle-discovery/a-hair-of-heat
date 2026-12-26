@@ -1,0 +1,36 @@
+numerical 8820a3e913b148183c97a45c8bb9d5e4684b4cda6a0d55608504593dce8405ae
+0_0 closed 0 0 reopen 0 min and max gain mm 0.07982096645999992 0.07982096647000003
+100_21 closed 92 1 reopen 91 min and max gain mm 0.07990559717000001 0.08010554126000002
+115_21 closed 422 13 reopen 409 min and max gain mm 0.07990559716899999 0.08010554126000002
+100_27 closed 95 1 reopen 94 min and max gain mm 0.07990559716999998 0.08010554125999997
+115_27 closed 435 15 reopen 420 min and max gain mm 0.079905597167 0.08010554126000002
+disc 21 Y -0.29407
+disc 21 U -0.20178
+disc 27 Y -0.30152
+disc 27 U -0.21073
+blade 21 bendY -0.03309
+blade 21 bendU 0.10895
+blade 27 bendY -0.18041
+blade 27 bendU -0.0617
+1.0 21 closest relative frequency separation 0.020111
+1.0 27 closest relative frequency separation 0.020457
+1.15 21 closest relative frequency separation 0.062862
+1.15 27 closest relative frequency separation 0.061228
+show- 5d2c0808ef250157199b76547b39f3b88591a01043db02f11afbb2c62ad71a6b
+0_0 closed 0 0 reopen 0 min and max gain mm 0.07982096645999992 0.07982096647000003
+100_21 closed 94 1 reopen 93 min and max gain mm 0.07990559717000001 0.08010554126000002
+115_21 closed 494 17 reopen 477 min and max gain mm 0.079905597173 0.08010554126000002
+100_27 closed 95 1 reopen 94 min and max gain mm 0.07990559717000001 0.08010554124999997
+115_27 closed 517 19 reopen 498 min and max gain mm 0.079905597173 0.08010554125999997
+disc 21 Y -0.06636
+disc 21 U 0.05374
+disc 27 Y -0.07323
+disc 27 U 0.04554
+blade 21 bendY -0.38778
+blade 21 bendU -0.30248
+blade 27 bendY -0.45667
+blade 27 bendU -0.38131
+1.0 21 closest relative frequency separation 0.080014
+1.0 27 closest relative frequency separation 0.080118
+1.15 21 closest relative frequency separation 0.0567
+1.15 27 closest relative frequency separation 0.056612

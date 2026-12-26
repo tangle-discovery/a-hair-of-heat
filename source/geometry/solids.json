@@ -1,0 +1,13 @@
+{
+  "solids": 89,
+  "imported": 89,
+  "valid": 89,
+  "volume_mm3": 1088294.9276394125,
+  "roundtrip_mm3": 1088294.9382986943,
+  "pairs": 3916,
+  "worst_mm3": 0.0,
+  "total_mm3": 0.0,
+  "geometry_sha256": "75fcca448bd53b7c8c94fb6d5a2a628a3319a7e2f4d6eeaedf858883b31fb0c9",
+  "profiles_sha256": "ff792eb94d124bbc8e3d5685731dff468c620c3b96d76042cc46685a732a73d5",
+  "step_sha256": "dfb2290de84dbea6fdc4eed37022eeaed0dfd50bf691e846f50bf2fa4c4121e7"
+}

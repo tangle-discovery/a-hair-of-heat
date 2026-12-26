@@ -1,0 +1,282 @@
+<style>
+:root{color-scheme:dark;--warm:#ffc389;--cool:#9bdaf5}
+*{box-sizing:border-box}body{color:#f1f1ec;font:16px/1.45 system-ui,sans-serif;overflow:hidden}
+#story{position:fixed;top:11vh;left:5vw;width:29vw;pointer-events:none;text-shadow:0 1px 8px #05090e}
+#story h1{font:normal clamp(32px,4vw,78px)/1.03 Georgia;margin:.3em 0;letter-spacing:-.034em;text-wrap:balance}
+#story p{max-width:32ch;margin:1em 0}small{font:600 11px/1.6 system-ui;letter-spacing:.14em;color:var(--warm);text-transform:uppercase}
+button{color:inherit;cursor:pointer;pointer-events:auto;background:none;border:0;border-bottom:1px solid #d89e61;padding:7px 0;font:inherit;margin:3px 15px 3px 0}
+button:hover,button:focus{color:var(--warm)}
+#notes{position:fixed;left:5vw;bottom:4vh;color:#b5c7d0;font-size:13px}
+#evidence{width:min(920px,96vw);padding:clamp(18px,5vw,64px);background:#101c24;color:#f3f0ee;border:1px solid #284553;max-height:91dvh;line-height:1.6}
+#evidence::backdrop{background:#020509da}#evidence summary{font-size:19px;cursor:pointer;padding:.75em 0;border-top:1px solid #425968}
+#evidence a{color:#abd8f0}#evidence h1{font:normal 2em Georgia}#evidence table{border-collapse:collapse;font-size:14px;display:block;overflow:auto}
+td,th{text-align:left;border-bottom:1px solid #496270;padding:7px}code{overflow-wrap:anywhere}#close{position:sticky;top:0;float:right;background:#101c24;padding:7px 14px;z-index:2}
+.big{font:normal clamp(36px,4vw,76px)/1.2 Georgia;color:var(--warm)}.bar{display:block;height:7px;margin:10px 0;background:#ffba72;transition:width 900ms}
+#story.gap,#story.dew{width:min(340px,35vw);padding:20px;left:3vw;top:6vh;background:linear-gradient(110deg,#05101bed,#05101b89);border-radius:3px}
+body.macro #notes{background:#09141dee;padding:4px 12px}
+@media(max-aspect-ratio:1/1){
+ #story,#story.gap,#story.dew{width:100vw;top:0;left:0;padding:18px 5vw;background:linear-gradient(#050911f5,transparent);font-size:14px}
+ #story h1{font-size:29px}#story p{max-width:none;margin:.5em 0}#notes{font-size:12px;bottom:2vh}
+ #story .big{font-size:33px}#story.dew{background:#06131ee6}
+}
+@media(max-height:730px){#story.gap,#story.dew{font-size:14px;padding:14px}#story.gap h1,#story.dew h1{font-size:30px}#story.gap p,#story.dew p{margin:.6em 0}#notes{bottom:2vh}}
+@media(max-aspect-ratio:1/1){#story.gap{top:0;background:linear-gradient(#07141ffa 60%,transparent);font-size:13px}#story.gap h1{font-size:24px}#story.gap p{margin:.25em 0}#story.gap .big{font-size:25px}#notes{font-size:11px}button{min-height:39px}}
+#evidence svg{width:100%;height:auto}
+#story{top:10dvh;width:30vw}
+#story.gap,#story.dew,#story.daily{width:min(363px,33vw);top:8dvh;left:4vw;padding:0;background:none}
+#story p{margin:.65em 0}
+#story h1{font-size:clamp(32px,3.9vw,71px)}
+#story .big{font-size:clamp(32px,3.5vw,60px);font-variant-numeric:tabular-nums}
+#story .headline{font:normal clamp(24px,2.7vw,49px)/1.22 Georgia;color:var(--warm)}
+#story .measure{font-variant-numeric:tabular-nums}
+#story .sub{font-size:13px;color:#c4d0d8}
+#story .sub strong{color:#fff}
+#story .measure b{font-weight:500}
+#story button{line-height:1.3}
+#story button.sub{border-bottom-color:#8195a4}
+button:focus-visible{outline:2px solid var(--warm);outline-offset:4px}
+body.macro #scrim{content:"";position:fixed;inset:0;pointer-events:none;background:linear-gradient(90deg,#02090ff7 0%,#02090fc9 29%,transparent 55%)}
+body.macro #notes{background:none;padding:0}
+#pins{position:fixed;inset:0;pointer-events:none}
+#pins button{position:absolute;transform:translate(-50%,-50%);border:0;margin:0;padding:0;min-width:48px;height:48px;display:grid;place-items:center}
+#pins button:before{content:"";width:24px;height:24px;border:1px solid #ffcf94;box-shadow:0 0 0 3px #17242d90,0 0 19px #ffd999;display:block;background:radial-gradient(circle,#ffe0a6 0 3px,transparent 4px);border-radius:100%}
+#pins button:hover:before{background-color:#eebb696b}
+#pins button span{position:absolute;background:#081521ed;color:#fff;border-radius:2px;font:500 13px/1.2 system-ui;padding:5px 7px;white-space:nowrap;top:37px}
+#pins button.up span{top:auto;bottom:37px}
+#pins button[data-pin=gap]{pointer-events:auto;touch-action:none}
+#liftHint{position:absolute;transform:translate(-50%,-100%);font-size:27px;line-height:1.3;color:#fff9ed;text-align:center;width:38px;height:38px;border:1px solid #f6dfbb;border-radius:50%;background:#1c1815b5;box-shadow:0 0 0 5px #0002}
+#liftHint:before{content:"↑";display:block;animation:pullhint 2s ease-in-out infinite}
+#pins button[data-pin=gap]:before{width:25px;height:25px;content:'↕';font-size:22px;background:#121e28cd;line-height:24px;animation:pullhint 2s ease-in-out infinite}
+@keyframes pullhint{50%{transform:translateY(-8px)}}
+#therm{position:relative;height:70px;max-width:300px;padding:0 14px;margin:8px 0 0 6px;pointer-events:auto;touch-action:manipulation}
+#tube{height:9px;position:absolute;left:0;right:0;border:1px solid #dcebf4;border-radius:10px;top:17px;background:#050d13}
+#tube:before{content:"";position:absolute;right:99%;width:17px;height:17px;top:-6px;border-radius:50%;background:var(--warm);border:1px solid #fff}
+#tube i{position:absolute;top:0;bottom:0;border-radius:6px;background:var(--warm)}
+#tube em{position:absolute;top:-9px;bottom:-8px;border-left:2px solid var(--cool)}
+#therm span,#therm button{position:absolute;top:0;border:0;padding:0;width:42px;height:65px;margin:0;display:grid;place-items:end center;transform:translateX(-50%);font:13px/1.4 system-ui}
+#therm button:hover{background:#ffd5841f}
+#therm span:before,#therm button:before{content:"";position:absolute;top:28px;height:10px;border-left:1px solid currentColor}
+#therm .actual{width:2px;position:absolute;top:12px;height:19px;background:#fff}
+#therm .ticks{position:absolute;top:28px;height:5px;left:0;right:0;background:repeating-linear-gradient(90deg,#b5bdc8 0px,#b5bdc8 1px,transparent 1px,transparent 4.1667%)}
+@media(max-height:740px){#story,#story.dew,#story.gap,#story.daily{top:5dvh;font-size:14px}#story h1{font-size:34px}#notes{font-size:11px}#story .big{font-size:36px}}
+@media(max-aspect-ratio:1/1){
+ #story,#story.gap,#story.dew,#story.daily{width:100%;top:0;left:0;padding:16px 5vw;background:none;font-size:14px}
+ #story h1{font-size:clamp(24px,7.3vw,32px);max-width:24ch;margin:.24em 0}#story .big{font-size:30px}
+ #story p{margin:.4em 0;max-width:42ch}#story .sub{font-size:12px}#notes{bottom:2dvh}
+ #story .after{position:fixed;left:5vw;right:5vw;bottom:12dvh}
+ body.macro #scrim{background:linear-gradient(#02090fff 0%,#02090fe0 18%,transparent 36%,transparent 59%,#02090ff0 84%,#02090fff)}
+ #therm{margin-left:11px;width:min(78vw,315px);height:63px}
+}
+@media(max-height:630px) and (min-aspect-ratio:1/1){
+ #story,#story.gap,#story.dew,#story.daily{top:12px;left:3vw;width:38vw;font-size:13px;max-height:calc(100dvh - 64px);overflow:auto;pointer-events:auto}
+ #story .big,#story h1,#story .headline{font-size:23px}
+ #story p{margin:5px 0}#notes{left:3vw;bottom:4px;font-size:10px}#story button,#notes button{padding:4px 0;margin:1px 13px 1px 0}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.compared{display:flex;justify-content:space-between;font-size:12px;color:#c6d6df}
+.track{height:7px;outline:1px solid #999687;background:#ffc38920;margin:6px 0}
+.track .bar{margin:0}
+#story .gapAction #hair{min-width:6.5em;text-align:left}
+@media(min-aspect-ratio:1/1) and (min-height:631px){#story .gapAction{position:fixed;bottom:17dvh;left:4vw;width:min(375px,33vw)}}
+@media(max-width:365px){#story .gapAction button{font-size:12px;margin-right:10px}}
+#travel{position:fixed;inset:0;background:radial-gradient(ellipse at 63% 48%,#101b25,#02050a);pointer-events:none}
+#travel img{position:absolute;width:min(61.2vw,89.4vh);left:65.8%;top:49.5%;transform:translate(-50%,-50%);mask-image:linear-gradient(to right,transparent,black 2%,black 98%,transparent)}
+#machineCover{z-index:0}
+#travel:not([hidden])~#machineCover{display:none}
+#wheelSite{position:fixed;padding:0;margin:0;width:36px;height:36px;transform:translate(-50%,-50%);border-radius:100%;border:1px solid #ffd49a;background:#fdcc8114;box-shadow:0 0 0 3px #06111977,0 0 16px #ffad5070}
+#wheelSite span{font:12px system-ui;white-space:nowrap;position:absolute;left:100%;top:50%;padding:4px 7px;background:#030911e8;color:#ffd49a;border-radius:3px}
+#wheelSite.left span{left:auto;right:100%}
+@media(max-aspect-ratio:1/1){#travel img{width:min(91.2vw,60.7vh);left:50%;top:56.35%}#wheelSite{pointer-events:none}#wheelSite span{font-size:11px;left:50%;top:102%;transform:translateX(-50%)}#wheelSite.left span{left:50%;right:auto}}
+#pairRecord{scroll-margin-top:45px}
+.pairPlot{font-size:14px;font-variant-numeric:tabular-nums;margin-block:14px 24px}
+.pairPlot div{display:flex;align-items:center;gap:10px;justify-content:space-between}
+.pairPlot div:nth-child(3n+1){margin-top:18px;margin-bottom:4px;color:#c5eafb}
+.pairPlot div span:first-child{width:65px}
+.pairPlot i{flex:1;background:#26333c;height:9px}
+.pairPlot b{display:block;height:100%;background:var(--warm)}
+.pairPlot div:nth-child(3n) b{background:var(--cool)}
+#evidence #pairRecord summary{padding-right:70px}
+</style>
+<div id=scrim></div><div id=story></div><div id=pins></div>
+<footer id=notes><button id=proof>Equations &amp; misses ↗</button><button id=home>↺ Engine</button><br>Engine Teams · 1.8 m figure · Calculated, never built.</footer>
+<dialog id=evidence><button id=close>Close ×</button><h1>What the wheel costs</h1><p>Calculated scenarios · efficiency unvalidated at this Reynolds number. The public preregistration requirement fails for the first trial.</p>
+<details><summary>The thermometer and the daily draw</summary>
+<p>The oxygen fire readout uses the restriction and re-entry estimate with nominal inputs. The coloured thermometer band spans all three calculations and 10,000 paired scenarios. It interpolates the envelope between the five tabulated gaps. The scale starts at 6 K and grows to keep the whole positive band and any guess in view. A guess is for an extra 0.080 mm, compared at that opening alone.</p>
+<p>The day number since 1 January 1970 UTC modulo 10,000 gives the row index in engines.csv. Each UTC day allows one repair. Where browser storage is available, the date and choice stay on the device. Otherwise the limit lasts until reload. Differences use unrounded values. The engine starts with all three assumed faults. Blade and vane marks show the sampled efficiency debit relative to its upper bound. The joint mark shows the sampled leak fraction relative to 1.6%. The numerical comparison uses guessed losses of zero to three efficiency points for blade grain and 0.06 to 0.50 points for the vane. For the joint, losing a fraction f of the flow translates to an efficiency debit of 0.78 f / 0.985. The isolated effects add in equivalent efficiency. Each saved temperature uses a fresh solve with that one fault removed. This game ranks guessed examples. It does not establish an observed response to a surface finish or wear.</p></details>
+__DETAILS__</dialog>
+<script>
+__SOLVE__
+const DATA=__DATA__, BANDS=__BANDS__, model=experiment(DATA),story=document.querySelector('#story'),evidence=document.querySelector('#evidence'),pins=document.querySelector('#pins');
+const names={rough:'Rough blade',edge:'Thick vane',leak:'Leaking joint'}, keys=Object.keys(names);
+let page='start',kind='parent',mended=false,choice=null,guess=null,queued=null;
+let today,rowId,draw,faultLoss,worst,sumLoss,dailyFire;
+const savedMend='turbine-one-mend-v1';
+const saving=k=>dailyFire-model.balance('parent',sumLoss-faultLoss[k]);
+function deal(){
+ today=new Date();rowId=Math.floor(+today/86400000)%10000;draw=model.draw(rowId);
+ faultLoss={rough:draw.rough,edge:draw.edge,leak:draw.leak*.78/.985};
+ worst=keys.reduce((a,b)=>faultLoss[a]>faultLoss[b]?a:b);
+ sumLoss=draw.base+keys.reduce((a,b)=>a+faultLoss[b],0);
+ dailyFire=model.balance('parent',sumLoss);
+ choice=null;
+ try{
+  const previous=JSON.parse(localStorage.getItem(savedMend));
+  if(previous?.date===today.toISOString().slice(0,10)&&keys.includes(previous.choice))choice=previous.choice
+ }catch{}
+ if(page==='daily'){setFaults();render()}
+ setTimeout(deal,86400000-(+today%86400000)+50)
+}
+deal();
+function btn(id,text,style=''){return '<button class="'+style+'" id="'+id+'">'+text+'</button>'}
+function setFaults(){
+ const daily=page==='daily';
+ wheel.faults({rough:page==='dew'&&!mended ? .66 : daily&&choice!=='rough'?draw.rough/.03:0,edge:daily&&choice!=='edge'?draw.edge/.005:0,leak:daily&&choice!=='leak'?draw.leak/.016:0})
+}
+function go(obj){
+ wheel.set(obj)
+}
+function change(to,g=model.datum){
+ if(!window.wheel){queued=to;return}
+ page=to;
+ const gap=page==='gap';document.body.classList.toggle('macro',gap);
+ pins.innerHTML='';setFaults();
+ go({open:page==='start'?0:1,macro:gap?1:0,gap:g});render()
+}
+function band(g){
+ const rows=BANDS[kind],idx=Math.max(0,Math.min(3,Math.floor((g-.08)/.08))),u=(g-rows[idx].g)/.08;
+ const values=rows[idx].values.map((v,k)=>[1,4].map(t=>v[t]*(1-u)+u*rows[idx+1].values[k][t])).flat();
+ return [Math.min(...values),Math.max(...values)]
+}
+function temperatureGauge(g,lo,hi,nominal){
+ const ask=Math.abs(g-model.datum)<.0001, limit=6*Math.max(1,Math.ceil(hi/6)),mark=x=>Math.max(0,Math.min(100,100*x/limit))+'%';
+ if(g<model.datum-.0001)return '';
+ const ticks=[0,1,2,3,4,5,6].map(n=>n*limit/6).map(n=>ask?'<button aria-label="Guess '+n+' kelvins" style="left:'+mark(n)+'" data-guess="'+n+'">'+n+'</button>':'<span style="left:'+mark(n)+'">'+n+'</span>').join('');
+ return '<div id=therm aria-label="Additional kelvins"><div id=tube><i style="left:'+mark(lo)+';width:'+mark(hi-lo)+'"></i>'+(guess===null?'':'<em style="left:'+mark(guess)+'"></em>')+'</div><div class=ticks></div>'+(ask?'':'<div class=actual style="left:'+mark(nominal)+'"></div>')+ticks+'</div>'
+}
+function gapText(g){
+ const base=DATA[kind].center, i=kind==='parent'?'Original throat · inferred':'Redrawn throat';
+ const head='<small>'+i+'</small><h1 class=measure>'+g.toFixed(3)+' mm</h1>';
+ const reset=btn('resetGap','↺ Gap','sub');
+ if(g<.07999)return head+'<p>'+(g<.0001?'Contact. The ring rubs the wheel.':'The hair no longer fits. Below the solved range.')+'</p>'+reset;
+ const [lo,hi]=band(g),a=model.pair(kind,g),changed=Math.abs(g-model.datum)>.00009;
+ const oneHair=Math.abs(g-model.datum-model.hair)<.00051;
+ const label=x=>(x>0?'+':'')+x.toFixed(2);
+ const read=changed?'<div class="headline measure">'+label(lo)+' to '+label(hi)+' K</div><div class=sub>'+(oneHair?'One hair · ':'')+'Calculated spread · change in fire</div>':'<p>Lift the ring by one hair, 0.080 mm.</p>';
+ const temp='<p class="measure sub">Fire with mixing <strong>'+base.toFixed(2)+(changed?' → '+(base+a[1]).toFixed(2):'')+' K</strong></p>';
+ const prompt=changed?(oneHair&&guess!==null?'Your guess of '+guess+' K is '+(guess>=lo&&guess<=hi?'inside':'outside')+' the spread.':''):'How much hotter? Tap a guess in K or pull.';
+ const why=g>model.datum?'Gas slips past the blades. The fire burns hotter to do the same work.':'Less gas escapes. The fire can cool.';
+ return head+read+temp+'<div class=sub>'+prompt+'</div>'+temperatureGauge(g,lo,hi,a[1])+
+ '<div class="after gapAction">'+(changed?'<p>'+why+'</p>':'')+
+ (changed?btn('mend','Compare a repair · find rain →')+'<br>':'')+btn('hair',oneHair?'One hair ✓':'+ One hair ↑')+
+ (changed?btn('switch',kind==='parent'?'Redraw throat':'Original throat','sub')+reset:'')+'</div>'
+}
+function dailyText(){
+ const when=today.toISOString().slice(0,10);
+ let h='<small>One mend · '+when+' UTC</small><h1>Engine '+(rowId+1)+' of 10,000</h1>';
+ if(!choice)return h+'<p>Which repair cools the fire most? Tap one mark on the metal.</p><p class=sub>Calculated fire · original throat<br><strong>'+dailyFire.toFixed(2)+' K</strong> with three guessed faults</p><div class=after>'+btn('into','See the gap ↗')+'</div>';
+ return h+'<p>'+names[choice]+' mended</p><div class=big>−'+saving(choice).toFixed(2)+' K</div><div class="sub measure">'+dailyFire.toFixed(2)+' → '+(dailyFire-saving(choice)).toFixed(2)+' K</div><p>'+(choice===worst?'That saved the most heat today.':names[worst]+' would have saved '+saving(worst).toFixed(2)+' K.')+'</p><div class=after><p class=sub>Drawn losses are guesses. A new wheel arrives at midnight UTC.</p>'+btn('mend','Find rain →')+btn('into','See the gap ↗')+'</div>';
+}
+function render(){
+ const s=window.wheel?.state||{open:0,gap:model.datum},g=s.gap;
+ let h='';
+ if(page==='start'||page==='stage'){
+  const stage=s.open>.866;
+  h=stage?'<small>Oxygen turbine · calculated</small><h1>Open the gap round the wheel by a hair.</h1>'+btn('into','Pull the ring ↗'):'<small>Oxygen turbine</small><h1>A hair of heat</h1><p>Drag right to take it apart. Drag back to close it.</p>'+btn('into','Go to the hair ↗')+'<p class=sub>Assembly order unproven</p>';
+ }else if(page==='gap'){
+  h=gapText(g);
+ }else if(page==='daily'){
+  h=dailyText();
+ }else if(page==='rain'){
+  h=rainText();
+ }else{
+  h='<small>Separate check · pure oxygen</small><h1>What will one point buy?</h1><p>Back at 0.24 mm. Recover one point of turbine efficiency.</p><div class=big id=gain>'+(mended?'1.08':'6.24')+' K</div><div class=compared>'+(mended?'<span>Keep gas dry</span><span>Fixed ratio · 6.24 K</span>':'<span>Fixed pressure ratio</span>')+'</div><div class=track><span class=bar style="width:'+(mended?'17.3':'100')+'%"></span></div><p>'+(mended?'Only a sixth survives. The gas cools as it expands. Keeping it dry means giving up some pressure drop.':'At fixed pressure ratio, that much less heat will do the same work. But colder gas can turn water vapour into fog.')+'</p><div class=after>'+btn('toggle',mended?'Ignore dew':'Keep it dry ❄')+btn('seeRain','Find rain →')+'<p class=sub>Pure oxygen power check · ideal water threshold</p>'+btn('paired','Check both shafts ↗','sub')+btn('daily','Today’s repair ↗','sub')+'</div>';
+ }
+ story.className=page==='rain'?'dew':page;
+ if(story.dataset.state!==h){
+  const focus=story.contains(document.activeElement)?document.activeElement.id:null;
+  story.innerHTML=h;story.dataset.state=h;
+  if(focus)document.getElementById(focus)?.focus({preventScroll:true})
+ }
+}
+function projectPins(){
+ if(!window.wheel)return;
+ const s=wheel.state,whole=s.open>.995&&s.macro<.01;
+ if(page==='dew'&&whole&&!mended){
+  let [x,y]=wheel.targets().rough;
+  if(!pins.querySelector('#mendPoint'))pins.innerHTML='<button id=mendPoint aria-label="Recover one point and keep the gas dry"><span>+1 point</span></button>';
+  Object.assign(pins.firstChild.style,{left:x+'px',top:y+'px'});return
+ }
+ if(page==='gap'&&s.macro>.998&&Math.abs(s.gap-model.datum)<.0001){
+  if(!pins.querySelector('#liftHint'))pins.innerHTML='<div aria-hidden=true id=liftHint></div>';
+  const [x,y]=wheel.project(0,DATA.layout.seal_radius*1000+s.gap,0);
+  Object.assign(pins.firstChild.style,{left:x+'px',top:y-10+'px'});return
+ }
+ let show=whole&&(page==='start'||page==='stage')?['gap']:whole&&page==='daily'&&!choice?keys:[];
+ if(!show.length){pins.innerHTML='';return}
+ const coords=wheel.targets();
+ if(pins.dataset.mode!==show.join()||!pins.childElementCount){
+  pins.dataset.mode=show.join();
+  pins.innerHTML=show.map(k=>'<button data-pin="'+k+'" aria-label="'+(names[k]||'Pull the ring')+'">'+(k==='gap'?'':'<span>'+names[k]+'</span>')+'</button>').join('')
+ }
+ for(const el of pins.children){
+  let k=el.dataset.pin,[x,y]=coords[k];
+  el.style.left=x+'px';el.style.top=y+'px';el.classList.toggle('up',k!=='edge');
+ }
+}
+// A tap on the lift cue takes exactly one hair. A drag stays with the scene's continuous ring motion.
+let tapStart=null;
+document.querySelector('#machine').addEventListener('pointerdown',e=>{
+ tapStart=null;
+ const hint=document.querySelector('#liftHint');
+ if(!hint)return;
+ const r=hint.getBoundingClientRect();
+ if(Math.abs(e.clientX-r.left-19)<26&&Math.abs(e.clientY-r.top-19)<26)
+  tapStart=[e.pointerId,e.clientX,e.clientY]
+});
+document.querySelector('#machine').addEventListener('pointerup',e=>{
+ if(tapStart&&tapStart[0]===e.pointerId&&page==='gap'&&Math.hypot(e.clientX-tapStart[1],e.clientY-tapStart[2])<4)
+  go({gap:model.datum+model.hair});
+ tapStart=null
+});
+pins.addEventListener('pointerdown',e=>{
+ const b=e.target.closest('[data-pin=gap]');if(!b)return;
+ b.setPointerCapture(e.pointerId);b.dataset.start=e.clientY
+});
+pins.addEventListener('pointerup',e=>{
+ const b=e.target.closest('[data-pin=gap]');if(!b||!b.dataset.start)return;
+ const dy=b.dataset.start-e.clientY;delete b.dataset.start;
+ if(Math.abs(dy)>7){change('gap',model.datum+Math.sign(dy)*model.hair)}
+});
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.guess!==undefined){guess=+b.dataset.guess;go({gap:model.datum+model.hair});return}
+ if(b.dataset.pin){
+  const k=b.dataset.pin;
+  if(k==='gap')change('gap');
+  else if(page==='daily'&&!choice){choice=k;
+   try{localStorage.setItem(savedMend,JSON.stringify({date:today.toISOString().slice(0,10),choice}))}catch{}
+   setFaults();pins.innerHTML='';render()}
+  return
+ }
+ switch(b.id){
+ case 'paired':{const p=document.getElementById('pairRecord');p.open=true;evidence.showModal();p.scrollIntoView({block:'start'});break}
+ case 'proof':evidence.showModal();break;case 'close':evidence.close();break;
+ case 'home':change('start');break;case 'openWheel':change('stage');break;
+ case 'into':change('gap');break;case 'hair':go({gap:model.datum+model.hair});break;
+ case 'switch':kind=kind==='parent'?'redrawn':'parent';render();break;
+ case 'resetGap':guess=null;go({gap:model.datum});break;
+ case 'mend':mended=false;change('dew');break;
+ case 'daily':change('daily');break;
+ case 'mendPoint':case 'toggle':mended=!mended;setFaults();render();if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.querySelector('.bar').animate([{width:mended?'100%':'17.3%'},{width:mended?'17.3%':'100%'}],{duration:900});break;
+ }
+});
+addEventListener('wheelchange',render);
+addEventListener('wheeldrawn',projectPins);
+addEventListener('wheelready',()=>{if(queued)change(queued);else render()});render();
+addEventListener('keydown',e=>{
+ if(!window.wheel||document.querySelector('dialog[open]'))return;
+ if(e.key==='Escape')change('start');
+ if(e.key==='ArrowRight')change(wheel.state.open>.86?'gap':'stage');if(e.key==='ArrowLeft')change(page==='gap'?'stage':'start');
+ if(e.key==='ArrowUp'||e.key==='ArrowDown'){if(page!=='gap')change('gap');else wheel.set({gap:wheel.state.gap+(e.key==='ArrowUp'?model.hair:-model.hair)})}
+});
+</script>
