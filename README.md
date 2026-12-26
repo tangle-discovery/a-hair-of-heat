@@ -105,7 +105,6 @@ The page in `page/` differs from a rebuilt one in a few links, which were turned
 **Not here:**
 
 - The conversations of the agents. They follow separately, once they have been read through.
-- The printouts of the two starting runs, `raw-seeds.md`. Their inputs and histories are in `source/stage/data/seeds.md`.
 - Two small test programs that the notes name, `coverage.py` and `mobileCoverage.py`, and the film tool that `source/film.mjs` calls.
 - `code.md`, which the strength notes and the page name. It held the program that is now [source/metal/run.py](source/metal/run.py); run that.
 - The flow fields and logs of the seal runs. The final numbers of all 19 are in the notes.
