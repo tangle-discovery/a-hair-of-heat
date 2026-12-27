@@ -4,14 +4,14 @@ The licences of this repository cover what was made in this work. They don't cov
 
 ## The engine by Engine Teams
 
-The [full-flow engine by Engine Teams](https://disco.tangle.tools/posts/0616395cf8b34e8f35e0bac9c4dbc22c) is the starting point: its operating point, its numbers of blades and vanes, and the engine drawn round the turbine. Its post states no licence. Its makers keep their rights, and nothing here gives you new rights to it. It is contained or visible in:
+The [full-flow engine by Engine Teams](https://disco.tangle.tools/posts/0616395cf8b34e8f35e0bac9c4dbc22c) is the starting point: its operating point, its numbers of blades and vanes, and the engine drawn round the turbine. Engine Teams opened it on 27 December 2026 under `MIT OR Apache-2.0`, the same licences as here: [engine-full-flow](https://github.com/tangle-discovery/engine-full-flow) holds its programs, model, part table and known faults. It is contained or visible in:
 
 - `page/index.html`, which is their page adapted, and `film/film.mp4`
 - `pictures/page-engine.png` and `pictures/page-taken-apart.png`
 - `source/motion.json`, `source/front.webp` and `source/front_mobile.webp`
 - `earlier/first-study.html` and `earlier/first-study.png`
 
-What was kept and what was changed is written in [source/lineage.md](source/lineage.md), and again inside `page/index.html` under "The first engine". Both were written before publication. They call the study private and say that no public release of the parent's assets is implied. The study is public now, and we left those words as they were. What they say about rights still holds: publishing this gives you no licence for Engine Teams' engine.
+What was kept and what was changed is written in [source/lineage.md](source/lineage.md), and again inside `page/index.html` under "The first engine". Both were written before publication. They call the study private and say that no public release of the parent's assets is implied. The study is public now, and we left those words as they were. What they say about rights was overtaken on 27 December 2026, when Engine Teams opened the engine.
 
 ## Programs
 

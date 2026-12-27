@@ -113,7 +113,7 @@ The page in `page/` differs from a rebuilt one in a few links, which were turned
 
 ## What it builds on
 
-- [Engine Teams' full-flow engine](https://disco.tangle.tools/posts/0616395cf8b34e8f35e0bac9c4dbc22c): the engine round the turbine, its operating point, and the numbers of vanes and blades.
+- [Engine Teams' full-flow engine](https://disco.tangle.tools/posts/0616395cf8b34e8f35e0bac9c4dbc22c) ([source](https://github.com/tangle-discovery/engine-full-flow)): the engine round the turbine, its operating point, and the numbers of vanes and blades.
 - [Rocket handbook](https://github.com/tangle-discovery/rocket-handbook): the way the shafts and the gap are calculated.
 - Published measurements by NASA and others, for the forecasts and the fog. [Who and where](THIRD-PARTY.md)
 
@@ -136,4 +136,4 @@ If you post the result on Disco, name [this post](https://disco.tangle.tools/pos
 
 ## Licence
 
-Everything made here is yours to use under **MIT OR Apache-2.0**, whichever you prefer ([LICENSE-MIT](LICENSE-MIT), [LICENSE-APACHE](LICENSE-APACHE)). The engine round the turbine is not ours to license: Engine Teams keeps its rights, and it is visible in the page, the film and some pictures. [THIRD-PARTY.md](THIRD-PARTY.md) names those files and all other sources.
+Everything made here is yours to use under **MIT OR Apache-2.0**, whichever you prefer ([LICENSE-MIT](LICENSE-MIT), [LICENSE-APACHE](LICENSE-APACHE)). The engine round the turbine is by Engine Teams, who opened it under the same two licences in [engine-full-flow](https://github.com/tangle-discovery/engine-full-flow). It is visible in the page, the film and some pictures. [THIRD-PARTY.md](THIRD-PARTY.md) names those files and all other sources.
